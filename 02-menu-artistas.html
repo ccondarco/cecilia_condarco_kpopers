@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Escena K | Explorar Artistas</title>
+
+    <link rel="stylesheet" href="assets/css/00-style-global.css">
+    <link rel="stylesheet" href="assets/css/02-style-menu-artistas.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo">
+            <div class="logo-circulo"></div>
+        </div>
+        <nav class="main-navigation">
+            <ul>
+                <li><a href="01-index.html">Inicio</a></li>
+                <li><a href="02-menu-artistas.html" class="activo">Explorar Artistas</a></li>
+                <li><a href="05-eventos.html">Eventos y Convocatorias</a></li>
+                <li><a href="10-login.html">Iniciar Sesión / Registrarse</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="directorio">
+
+        <nav class="breadcrumb">
+            <a href="01-index.html">Inicio</a>
+            <span>›</span>
+            <!-- span es un contenedor inline que permite aplicar estilos a una parte del contenido sin generar un salto de línea.
+             Aquí funciona como un separador. -->
+            <span>Explorar Artistas</span>
+        </nav>
+
+        <section class="directorio-intro">
+            <div class="intro-texto">
+                <h1>Artistas de K-Pop Cover Dance</h1>
+                <p>Descubre los artistas de nuestra comunidad y conoce su trayectoria.</p>
+            </div>
+            <div class="buscador">
+                <span class="lupa">⌕</span>
+                <input type="text" placeholder="Buscar Artista...">
+                <!-- input permite introducir información. type="text" indica que se trata de un campo de texto. placeholder muestra un 
+                 texto de ayuda. -->
+            </div>
+        </section>
+
+        <section class="directorio-contenido">
+            <div class="listado-artistas">
+
+                <h2>Artistas registrados</h2>
+
+                <article class="artista-card">
+                    <div class="artista-imagen"></div>
+                    <div class="artista-informacion">
+                        <h3>GWIYOMI QUEENS</h3>
+                        <p class="artista-datos">
+                            La Paz <span>·</span> 3 integrantes
+                        </p>
+                        <div class="etiquetas">
+                            <span>Girl Groups</span>
+                            <span>Boy Groups</span>
+                            <span>Co-ed Groups</span>
+                        </div>
+                    </div>
+                    <a href="03-perfil-artista.html" class="ver-perfil">Ver perfil <span>→</span></a>
+                </article>
+
+                <article class="artista-card">
+                    <div class="artista-imagen"></div>
+                    <div class="artista-informacion">
+                        <h3>NAVIS</h3>
+                        <p class="artista-datos">
+                            La Paz <span>·</span> 5 integrantes
+                        </p>
+                        <div class="etiquetas">
+                            <span>Girl Groups</span>
+                            <span>Co-ed Groups</span>
+                        </div>
+                    </div><a href="03-perfil-artista.html" class="ver-perfil">Ver perfil <span>→</span></a>
+                </article>
+
+                <article class="artista-card">
+                    <div class="artista-imagen"></div>
+                    <div class="artista-informacion">
+                        <h3>María-José</h3>
+                        <p class="artista-datos">
+                            Cochabamba <span>·</span> Solista
+                        </p>
+                        <div class="etiquetas">
+                            <span>Solo</span>
+                            <span>Girl Groups</span>
+                        </div>
+                    </div><a href="03-perfil-artista.html" class="ver-perfil">Ver perfil <span>→</span></a>
+                </article>
+
+                <div class="paginacion">
+                    <p>Página 1 de 2</p>
+                    <a href="#siguiente">Siguiente</a>
+                </div>
+
+            </div>
+
+
+            <aside class="filtros">
+                <!-- aside es contenido complementario. En este caso, son los filtros del directorio. -->
+                <button class="filtro-activo">Todos</button>
+                <button>Agrupaciones</button>
+                <button>Solistas</button>
+            </aside>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-contenido">
+            <h3>La Escena K</h3>
+            <nav class="footer-navigation">
+                <ul>
+                    <li><a href="#sobre-plataforma">Sobre la Plataforma</a></li>
+                    <li><a href="#faq">Preguntas Frecuentes (FAQ)</a></li>
+                    <li><a href="#contacto">Contacto / Soporte</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="copyright">
+            © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
+        </p>
+    </footer>
+
+</body>
+</html>

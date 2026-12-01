@@ -1,0 +1,120 @@
+/* ------- STYLE-INICIO ------- */
+
+.inicio {
+    padding: var(--s24) 5% var(--s64);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.inicio h1 {
+    font-size: 84px;
+    font-weight: 700;
+    margin-bottom: var(--s8);
+}
+
+.inicio h2 {
+    font-size: var(--font-title-S);
+    font-weight: 500;
+    margin-bottom: var(--s48);
+}
+
+.inicio-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--s24);
+}
+
+.inicio-contenido p {
+    max-width: 600px;
+    font-size: var(--font-body-L);
+}
+
+.boton {
+    display: inline-block;
+
+    padding: var(--s16) var(--s24);
+
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    font-size: var(--font-body-M);
+
+    border-radius: 24px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: var(--background-dark-blue);
+    color: var(--text-white);
+}
+
+.caracteristicas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--s32);
+
+    padding: var(--s40) 4%;
+
+    background-color: var(--background-white);
+}
+
+.caracteristica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icono-circulo {
+    width: 116px;
+    height: 116px;
+
+    margin-bottom: var(--s24);
+
+    background-color: var(--background-pink);
+    border-radius: 50%;
+}
+
+.caracteristica h3 {
+    font-size: var(--font-body-L);
+    font-weight: 500;
+    margin-bottom: var(--s24);
+}
+
+.caracteristica p {
+    max-width: 240px;
+    font-size: var(--font-body-M);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .inicio {
+        text-align: center;
+        padding: var(--s40) var(--s24);
+    }
+
+    .inicio-contenido {
+        align-items: center;
+    }
+
+    .inicio h1 {
+        font-size: var(--font-title-XL);
+    }
+
+    .inicio h2 {
+        font-size: var(--font-title-XS);
+        /*margin-bottom: var(--s32);*/
+    }
+
+    .inicio-contenido p {
+        font-size: var(--font-body-M);
+    }
+
+    .caracteristicas {
+        grid-template-columns: 1fr;
+        gap: var(--s48);
+        padding: var(--s40) var(--s24);
+    }
+}

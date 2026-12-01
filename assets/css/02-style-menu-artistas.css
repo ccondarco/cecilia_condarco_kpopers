@@ -1,0 +1,249 @@
+/* ------- STYLE MENÚ ARTISTAS ------- */
+
+.directorio {
+    /*width: 80%;*/
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto;
+}
+
+.directorio-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--s32);
+
+    margin-bottom: var(--s24);
+}
+
+/*.intro-texto {
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+}*/
+
+.intro-texto h1 {
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+    font-size: var(--font-title-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.intro-texto p {
+    font-size: var(--font-body-L);
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    gap: var(--s16);
+
+    width:  300px;
+    min-height: var(--s16);
+
+    padding: var(--s4) var(--s16);
+
+    border: 1px solid var(--text-dark);
+    border-radius: var(--s24);
+}
+
+.lupa {
+    font-size: var(--font-title-XS);
+}
+
+.buscador input {
+    width: 100%;
+    border: none;
+    outline: none;
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+}
+
+.directorio-contenido {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: var(--s40);
+}
+
+.listado-artistas h2 {
+    font-size: var(--font-title-S);
+    font-weight: 600;
+    margin-bottom: var(--s24);
+}
+
+.artista-card {
+    display: flex;
+    align-items: center;
+    gap: var(--s32);
+
+    padding: var(--s24);
+    margin-bottom: var(--s16);
+
+    border: 2px solid var(--border-blue);
+    border-radius: var(--s24);
+}
+
+.artista-imagen {
+    width: var(--s136);
+    height: var(--s136);
+
+    background-color: var(--background-pink);
+    border-radius: 14px;
+}
+
+.artista-informacion {
+    flex: 1;
+}
+
+.artista-informacion h3 {
+    font-size: var(--font-body-L);
+    font-weight: 600;
+    margin-bottom: var(--s24);
+}
+
+.artista-datos {
+    margin-bottom: var(--s16);
+    font-size: var(--font-body-M);
+}
+
+.artista-datos span {
+    padding: 0 var(--s8);
+}
+
+.etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s8);
+}
+
+.etiquetas span {
+    padding: var(--s8) var(--s16);
+
+    border: 1px solid var(--border-blue);
+    border-radius: 24px;
+
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.ver-perfil {
+    display: flex;
+    align-items: center;
+    gap: var(--s16);
+
+    white-space: nowrap;
+    font-size: var(--font-body-M);
+
+    transition: 0.3s;
+}
+
+.ver-perfil:hover {
+    color: var(--background-blue);
+}
+
+.ver-perfil span {
+    font-size: var(--font-body-M);
+}
+
+.filtros {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--s8);
+}
+
+.filtros button {
+    padding: var(--s8) var(--s16);
+
+    background-color: var(--background-white);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s24);
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtros button:hover, .filtros .filtro-activo {
+    background-color: var(--background-pink);
+    border-color: var(--background-pink);
+}
+
+.paginacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 var(--s8);
+    margin-top: var(--s8);
+
+    font-size: var(--font-body-M);
+}
+
+.paginacion a {
+    transition: 0.3s;
+}
+
+.paginacion a:hover {
+    color: var(--background-blue);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .directorio {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .directorio-intro {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--s24);
+    }
+
+    .buscador {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    .directorio-contenido {
+        display: flex;
+        flex-direction: column;
+        gap: var(--s24);
+    }
+
+    .filtros {
+        order: 1;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .listado-artistas {
+        order: 2;
+    }
+
+    .artista-card {
+        flex-direction: column;
+        align-items: center;
+
+        text-align: center;
+        padding: var(--s24);
+        gap: var(--s16);
+    }
+
+    .artista-informacion h3 {
+        margin-bottom: var(--s16);
+    }
+
+    .ver-perfil {
+        align-self: flex-end;
+    }
+}

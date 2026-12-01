@@ -1,0 +1,252 @@
+/* ------- STYLE PERFIL PORTAFOLIO ------- */
+
+.perfil-portafolio {
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto;
+}
+
+.perfil-intro {
+    display: flex;
+    align-items: center;
+    gap: var(--s24);
+
+    margin-bottom: var(--s16);
+}
+
+.foto-perfil-grupo {
+    width: var(--s120);
+    height: var(--s120);
+
+    flex-shrink: 0;
+    overflow: hidden;
+
+    background-color: var(--background-pink);
+    border-radius: 50%;
+}
+
+.foto-perfil-grupo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.perfil-datos h1 {
+    font-size: var(--font-body-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.perfil-datos p {
+    font-size: var(--font-body-L);
+    margin-bottom: var(--s8);
+}
+
+.perfil-datos p span {
+    padding: 0 var(--s8);
+}
+
+.etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s8);
+}
+
+.etiquetas span {
+    padding: var(--s4) var(--s16);
+
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s24);
+
+    font-size: var(--font-body-M);
+}
+
+.perfil-tabs {
+    display: flex;
+    justify-content: center;
+    gap: var(--s32);
+
+    width: 100%;
+    padding: var(--s8);
+
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.perfil-tabs a {
+    padding: var(--s8) var(--s16);
+    font-size: var(--font-body-M);
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.perfil-tabs a:hover, .perfil-tabs .tab-activa {
+    opacity: 1;
+    border-bottom: 2px solid var(--background-pink);
+}
+
+.descripcion-portafolio {
+    margin-bottom: var(--s48);
+    font-size: var(--font-body-M);
+}
+
+.seccion-galeria {
+    margin-bottom: var(--s48);
+}
+
+.titulo-galeria {
+    display: inline-block;
+
+    margin-bottom: var(--s24);
+    padding-bottom: var(--s8);
+
+    border-bottom: 2px solid var(--background-blue);
+
+    font-size: var(--font-body-L);
+    font-weight: 600;
+}
+
+.galeria-fotografias {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--s8);
+}
+
+.fotografia-portafolio {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+
+    background-color: var(--background-pink);
+    border-radius: var(--s16);
+}
+
+.fotografia-portafolio img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.fotografia-portafolio img:hover {
+    transform: scale(1.04);
+}
+
+.galeria-videos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s16);
+}
+
+.video-portafolio {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    background-color: var(--background-pink);
+    border-radius: var(--s16);
+}
+
+.video-portafolio video {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.boton-ver-mas {
+    display: block;
+    width: 100%;
+
+    margin-top: var(--s16);
+    padding: var(--s16);
+
+    background-color: var(--background-blue);
+    color: var(--text-white);
+
+    border: none;
+    border-radius: var(--s16);
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-ver-mas:hover {
+    background-color: var(--background-dark-blue);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .perfil-portafolio {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .perfil-intro {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: var(--s16);
+    }
+
+    .foto-perfil-grupo {
+        width: var(--s112);
+        height: var(--s112);
+    }
+
+    .perfil-datos h1 {
+        font-size: var(--font-body-L);
+    }
+
+    .perfil-datos p {
+        font-size: var(--font-body-M);
+    }
+
+    .etiquetas {
+        justify-content: center;
+    }
+
+    .etiquetas span {
+        font-size: var(--font-caption-M);
+    }
+
+    .perfil-tabs {
+        gap: var(--s8);
+    }
+
+    .perfil-tabs a {
+        font-size: var(--font-caption-L);
+        padding: var(--s8);
+    }
+
+    .descripcion-portafolio {
+        font-size: var(--font-caption-L);
+        margin-bottom: var(--s32);
+    }
+
+    .seccion-galeria {
+        margin-bottom: var(--s40);
+    }
+
+    .titulo-galeria {
+        font-size: var(--font-body-L);
+    }
+
+    .galeria-fotografias {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .galeria-videos {
+        grid-template-columns: 1fr;
+        gap: var(--s16);
+    }
+}
