@@ -1,0 +1,211 @@
+/* ------- STYLE EDITAR PERFIL PORTAFOLIO ------- */
+
+.editar-portafolio-contenedor {
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto var(--s24);
+}
+
+.editar-portafolio-intro {
+    margin-bottom: var(--s16);
+}
+
+.editar-portafolio-intro h1 {
+    display: inline-block;
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+    font-size: var(--font-title-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.editar-portafolio-intro p {
+    font-size: var(--font-body-L);
+    max-width: 900px;
+}
+
+.perfil-tabs {
+    display: flex;
+    justify-content: center;
+    gap: var(--s32);
+    width: 100%;
+    padding: var(--s8);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.perfil-tabs a {
+    padding: var(--s8) var(--s16);
+    font-size: var(--font-body-M);
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+.perfil-tabs a:hover, .perfil-tabs .tab-activa {
+    opacity: 1;
+    border-bottom: 2px solid var(--background-pink);
+}
+
+.formulario-editar-portafolio {
+    padding: var(--s32) 0;
+}
+
+.campo-descripcion-portafolio {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s16);
+    margin-bottom: var(--s40);
+}
+
+.campo-descripcion-portafolio label {
+    font-size: var(--font-body-M);
+    font-weight: 700;
+}
+
+.campo-descripcion-portafolio textarea {
+    width: 100%;
+    padding: var(--s16);
+    resize: none;
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    color: var(--text-dark);
+    background-color: var(--background-white);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s16);
+}
+
+.campo-descripcion-portafolio textarea::placeholder {
+    color: var(--text-grey);
+}
+
+.bloque-multimedia {
+    margin-bottom: var(--s40);
+}
+
+.bloque-multimedia h2 {
+    display: inline-block;
+    font-size: var(--font-body-L);
+    font-weight: 600;
+    padding-bottom: var(--s8);
+    margin-bottom: var(--s8);
+    border-bottom: 2px solid var(--background-dark-blue);
+}
+
+.nota-personalizar {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s24);
+}
+
+.caja-agregar-fotos {
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px dashed var(--background-pink);
+    border-radius: var(--s24);
+    color: var(--background-pink);
+    font-size: 64px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.caja-agregar-videos {
+    width: 480px;
+    max-width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px dashed var(--background-pink);
+    border-radius: var(--s24);
+    color: var(--background-pink);
+    font-size: 64px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.barra-acciones-inferior {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--s24);
+    margin-top: var(--s48);
+    padding-top: var(--s24);
+    border-top: 1px solid var(--border-blue);
+}
+
+.boton-guardar {
+    padding: var(--s16) var(--s24);
+    background-color: var(--background-dark-blue);
+    color: var(--text-white);
+    border: none;
+    border-radius: var(--s16);
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-guardar:hover {
+    background-color: var(--background-blue);
+}
+
+.boton-cancelar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: var(--s16) var(--s24);
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s16);
+    font-size: var(--font-body-M);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.boton-cancelar:hover {
+    background-color: var(--primary-10);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .editar-portafolio-contenedor {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .editar-portafolio-intro h1 {
+        font-size: var(--font-title-S);
+    }
+
+    .perfil-tabs {
+        flex-wrap: wrap;
+        gap: var(--s8);
+    }
+
+    .perfil-tabs a {
+        font-size: var(--font-caption-L);
+        padding: var(--s8);
+    }
+
+    .formulario-editar-portafolio {
+        padding: var(--s16) 0;
+    }
+
+    .caja-agregar-fotos, .caja-agregar-videos {
+        width: 100%;
+        height: 220px;
+    }
+
+    .barra-acciones-inferior {
+        grid-template-columns: 1fr;
+    }
+}

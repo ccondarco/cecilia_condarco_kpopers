@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Iniciar Sesión </title>
+    <title>La Escena K | Iniciar Sesión</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/10-style-login.css">
 </head>
 <body>
 
@@ -15,25 +15,49 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
                 <li><a href="02-menu-artistas.html">Explorar Artistas</a></li>
-                <li><a href="05-eventos.html" class="activo">Eventos y Convocatorias</a></li>
-                <li><a href="10-login.html">Iniciar Sesión / Registrarse</a></li>
+                <li><a href="05-eventos.html">Eventos y Convocatorias</a></li>
+                <li><a href="10-login.html" class="activo">Iniciar Sesión / Registrarse</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main class="acceso-pagina">
 
-        <nav class="breadcrumb">
-            <a href="01-index.html">Inicio</a>
-            <span>›</span>
-            <span>Eventos y Convocatorias</span>
-        </nav>
+        <section class="tarjeta-acceso">
+            <h1 id="titulo-login">¡Hola!</h1>
+            <p class="subtitulo-acceso">Ingresa a tu cuenta.</p>
 
+            <form class="formulario-acceso" action="12-perfil-vacio.html" method="get">
+                <div class="campo-acceso">
+                    <label for="correo-login">Correo electrónico</label>
+                    <input type="email" id="correo-login" name="correo"
+                        placeholder="nombredeagrupación@gmail.com"> <!--required--> 
+                </div>
 
+                <div class="campo-acceso">
+                    <label for="contrasena-login">Contraseña</label>
+                    <input type="password" id="contrasena-login" name="contrasena"
+                        placeholder="Ingresa tu contraseña."> <!--required--> 
+                    <a href="#recuperar-contrasena" class="enlace-recuperar">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="submit" class="boton-acceso-principal">Iniciar sesión</button>
+            </form>
+
+            <p class="pie-acceso">
+                ¿Tu agrupación todavía no tiene una cuenta?<br>
+                <a href="11-registro.html">¡Regístrate aquí!</a>
+            </p>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +75,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

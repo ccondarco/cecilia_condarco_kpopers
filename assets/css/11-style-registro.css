@@ -1,0 +1,123 @@
+/* ------- STYLE REGISTRO ------- */
+
+.registro-pagina {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--s48) 5%;
+    background-color: var(--background-blue);
+}
+
+.tarjeta-registro {
+    width: 100%;
+    max-width: 520px;
+    padding: var(--s40);
+    border: 1px solid var(--text-white);
+    border-radius: var(--s32);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.tarjeta-registro h1 {
+    text-align: center;
+    font-size: var(--font-title-S);
+    font-weight: 700;
+    margin-bottom: var(--s4);
+}
+
+.subtitulo-registro {
+    text-align: center;
+    font-size: var(--font-body-M);
+    margin-bottom: var(--s24);
+}
+
+.formulario-registro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s16);
+}
+
+.campo-registro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+}
+
+.campo-registro label {
+    font-size: var(--font-caption-L);
+    font-weight: 500;
+}
+
+.campo-registro input, .campo-registro select {
+    width: 100%;
+    padding: var(--s16);
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    color: var(--text-dark);
+    background-color: var(--background-white);
+
+    border: none;
+    border-radius: var(--s24);
+}
+
+.campo-registro input::placeholder {
+    color: var(--text-grey);
+    font-size: var(--font-caption-L);
+}
+
+.ayuda-campo {
+    font-size: var(--font-caption-M);
+    color: var(--text-dark);
+    line-height: 1.4;
+}
+
+.boton-registro-principal {
+    width: 100%;
+    padding: var(--s16);
+    margin-top: var(--s8);
+
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    font-weight: 600;
+
+    border: none;
+    border-radius: var(--s24);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-registro-principal:hover {
+    background-color: var(--background-dark-blue);
+    color: var(--text-white);
+}
+
+.pie-registro {
+    margin-top: var(--s24);
+    text-align: center;
+    font-size: var(--font-caption-L);
+    color: var(--text-dark);
+}
+
+.pie-registro a {
+    font-weight: 600;
+}
+
+.pie-registro a:hover {
+    text-decoration: underline;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .registro-pagina {
+        padding: var(--s24);
+    }
+
+    .tarjeta-registro {
+        padding: var(--s24);
+        border-radius: var(--s24);
+    }
+}

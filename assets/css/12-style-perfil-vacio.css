@@ -1,0 +1,209 @@
+/* ------- STYLE PERFIL VACÍO ------- */
+
+.perfil-vacio-contenedor {
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto var(--s8);
+}
+
+.perfil-intro-vacio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--s24);
+}
+
+.perfil-vacio-identidad {
+    display: flex;
+    align-items: center;
+    gap: var(--s24);
+}
+
+.foto-perfil-grupo-vacio {
+    width: var(--s136);
+    height: var(--s136);
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border: 2px solid var(--background-pink);
+    border-radius: 50%;
+    color: var(--background-pink);
+    font-size: var(--font-body-M);
+    font-weight: 500;
+}
+
+.perfil-datos-vacio h1 {
+    font-size: var(--font-body-L);
+    font-weight: 600;
+}
+
+.boton-editar-perfil {
+    display: inline-block;
+    padding: var(--s16) var(--s24);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+    font-size: var(--font-caption-M);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    border-radius: var(--s16);
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.boton-editar-perfil:hover {
+    background-color: var(--background-dark-blue);
+}
+
+.perfil-tabs {
+    display: flex;
+    justify-content: center;
+    gap: var(--s32);
+    width: 100%;
+    padding: var(--s8);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.perfil-tabs a {
+    padding: var(--s8) var(--s16);
+    font-size: var(--font-body-M);
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+.perfil-tabs a:hover, .perfil-tabs .tab-activa {
+    opacity: 1;
+    border-bottom: 2px solid var(--background-pink);
+}
+
+.perfil-vacio-cuerpo {
+    display: grid;
+    grid-template-columns: var(--s258) 1fr;
+    gap: var(--s40);
+    align-items: start;
+    padding: var(--s8) 0 var(--s32);
+}
+
+.marco-vacio-portada {
+    width: 100%;
+    height: var(--s280);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border: 2px solid var(--background-pink);
+    border-radius: var(--s24);
+    color: var(--background-pink);
+    font-size: var(--font-body-M);
+    font-weight: 500;
+}
+
+.perfil-vacio-secciones {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s32);
+}
+
+.bloque-vacio h2 {
+    display: inline-block;
+    font-size: var(--font-body-L);
+    font-weight: 600;
+    padding-bottom: var(--s8);
+    margin-bottom: var(--s16);
+    border-bottom: 2px solid var(--background-dark-blue);
+}
+
+.texto-vacio {
+    font-size: var(--font-body-M);
+    color: var(--text-dark);
+}
+
+.tarjeta-integrante-vacio {
+    display: flex;
+    align-items: center;
+    gap: var(--s24);
+    padding: var(--s24);
+    border: 1px solid var(--border-blue);
+    border-radius: 64px;
+}
+
+.foto-integrante-vacio {
+    width: var(--s120);
+    height: var(--s120);
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border: 2px solid var(--background-pink);
+    border-radius: 50%;
+    color: var(--background-pink);
+    font-size: var(--font-body-M);
+    font-weight: 500;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .perfil-vacio-contenedor {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .perfil-intro-vacio {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: var(--s16);
+    }
+
+    .perfil-vacio-identidad {
+        flex-direction: column;
+        gap: var(--s16);
+    }
+
+    .foto-perfil-grupo-vacio {
+        width: var(--s112);
+        height: var(--s112);
+    }
+
+    .perfil-tabs {
+        gap: var(--s8);
+        flex-wrap: wrap;
+    }
+
+    .perfil-tabs a {
+        font-size: var(--font-caption-L);
+        padding: var(--s8);
+    }
+
+    .perfil-vacio-cuerpo {
+        grid-template-columns: 1fr;
+        gap: var(--s32);
+        padding: var(--s16) 0;
+    }
+
+    .marco-vacio-portada {
+        height: var(--s280);
+    }
+
+    .tarjeta-integrante-vacio {
+        flex-direction: column;
+        text-align: center;
+        border-radius: var(--s24);
+    }
+
+    .foto-integrante-vacio {
+        width: var(--s96);
+        height: var(--s96);
+    }
+}

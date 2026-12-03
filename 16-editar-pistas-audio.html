@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Editar Perfil - Pistas de Audio </title>
+    <title>La Escena K | Editar Perfil - Pistas de Audio</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/16-style-editar-pistas.css">
 </head>
 <body>
 
@@ -15,25 +15,137 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
                 <li><a href="02-menu-artistas.html">Explorar Artistas</a></li>
-                <li><a href="05-eventos.html" class="activo">Eventos y Convocatorias</a></li>
-                <li><a href="10-login.html">Iniciar Sesión / Registrarse</a></li>
+                <li><a href="05-eventos.html">Eventos y Convocatorias</a></li>
+                <li><a href="12-perfil-vacio.html" class="activo">Mi Cuenta</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main>
+        <div class="pistas-cuenta-contenedor">
+            <nav class="breadcrumb">
+                <a href="01-index.html">Inicio</a>
+                <span>›</span>
+                <a href="12-perfil-vacio.html">Mi Cuenta</a>
+                <span>›</span>
+                <span>Editar perfil</span>
+            </nav>
 
-        <nav class="breadcrumb">
-            <a href="01-index.html">Inicio</a>
-            <span>›</span>
-            <span>Eventos y Convocatorias</span>
+            <section class="pistas-cuenta-intro">
+                <h1>Revisa y edita tus pistas de audio</h1>
+                <p>Consulta y administra las pistas de audio que subiste.</p>
+            </section>
+        </div>
+
+        <nav class="perfil-tabs">
+            <a href="13-editar-detalles.html">Detalles</a>
+            <a href="14-editar-portafolio.html">Portafolio multimedia</a>
+            <a href="15-editar-postulaciones.html">Postulaciones</a>
+            <a href="16-editar-pistas-audio.html" class="tab-activa">Pistas de Audio</a>
         </nav>
 
+        <div class="pistas-cuenta-contenedor">
+            <section class="seccion-mis-pistas">
+                <div class="mis-pistas-header">
+                    <div>
+                        <h2>Mis Pistas</h2>
+                        <p>Tus archivos subidos</p>
+                    </div>
 
+                    <div class="filtros-pistas" role="group">
+                        <button type="button" class="filtro-pista-activo">Todas</button>
+                        <button type="button">Eventos Futuros</button>
+                        <button type="button">Eventos finalizados</button>
+                    </div>
+                </div>
+
+                <article class="pista-item-card">
+                    <p class="pista-etiqueta-nombre">Nombre de pista:</p>
+                    <h3 class="pista-archivo-titulo">BTS_ARIRANG_Medley.mp3</h3>
+
+                    <div class="pista-ficha-tecnica">
+                        <span>MP3</span>
+                        <span>·</span>
+                        <span>4:32</span>
+                        <span>·</span>
+                        <span>8.4 MB</span>
+                    </div>
+
+                    <section class="pista-datos-lista">
+                        <div class="pista-detalle-fila">
+                            <p>
+                                <strong>Nombre de presentación:</strong>
+                                <span><strong>K-PULSE - ARIRANG Tour Medley</strong></span>
+                            </p>
+                            <p>
+                                <strong>Tipo de presentación:</strong>
+                                <span>Mashup / Medley</span>
+                            </p>
+                            <p>
+                                <strong>Canciones interpretadas:</strong>
+                                <span>Hooligan, Aliens, FYA</span>
+                            </p>
+                            <p>
+                                <strong>Evento:</strong>
+                                <span>ARMY EXPERIENCE (BTS WORLD TOUR ARIRANG - LIVE VIEWING)</span>
+                            </p>
+                        </div>
+                    </section>
+
+                    <div class="pista-acciones">
+                        <a href="09-confirmacion-postulacion.html" class="boton-pista-accion">Ver postulación</a>
+                        <a href="08-postulacion.html" class="boton-pista-accion">Editar pista de audio</a>
+                    </div>
+                </article>
+
+                <article class="pista-item-card">
+                    <p class="pista-etiqueta-nombre">Nombre de pista:</p>
+                    <h3 class="pista-archivo-titulo">this_that_remix.mp3</h3>
+
+                    <div class="pista-ficha-tecnica">
+                        <span>MP3</span>
+                        <span>·</span>
+                        <span>3:57</span>
+                        <span>·</span>
+                        <span>7.7 MB</span>
+                    </div>
+
+                    <section class="pista-datos-lista">
+                        <div class="pista-detalle-fila">
+                            <p>
+                                <strong>Nombre de presentación:</strong>
+                                <span><strong>K-PULSE - This & That remix presentation</strong></span>
+                            </p>
+                            <p>
+                                <strong>Tipo de presentación:</strong>
+                                <span>Remix</span>
+                            </p>
+                            <p>
+                                <strong>Canciones interpretadas:</strong>
+                                <span>This & That</span>
+                            </p>
+                            <p>
+                                <strong>Evento:</strong>
+                                <span>HALLOWEEN MIN CHAN: THIS & THAT <span>·</span> <strong>FINALIZADO</strong></span>
+                            </p>
+                        </div>
+                    </section>
+
+                    <div class="pista-acciones">
+                        <a href="09-confirmacion-postulacion.html" class="boton-pista-accion">Ver postulación</a>
+                    </div>
+                </article>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +163,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Postulación a Evento </title>
+    <title>La Escena K | Postulación a Evento</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/08-style-postulacion.css">
 </head>
 <body>
 
@@ -15,6 +15,11 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
@@ -25,15 +30,107 @@
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main class="postulacion-pagina">
 
         <nav class="breadcrumb">
             <a href="01-index.html">Inicio</a>
             <span>›</span>
-            <span>Eventos y Convocatorias</span>
+            <a href="05-eventos.html">Eventos y Convocatorias</a>
+            <span>›</span>
+            <span>Postulación a Evento</span>
         </nav>
 
+        <section class="postulacion-intro">
+            <h1>Postulación a Evento</h1>
+            <p>Completa los datos de tu presentación.</p>
+        </section>
 
+        <form class="formulario-postulacion" action="09-confirmacion-postulacion.html" method="get">
+
+            <fieldset class="seccion-formulario">
+                <legend>1. INFORMACIÓN DEL PARTICIPANTE</legend>
+
+                <div class="dato-recuperado">
+                    <span class="dato-recuperado-etiqueta">NOMBRE DEL PARTICIPANTE</span>
+                    <strong class="dato-recuperado-valor">K-PULSE</strong>
+                </div>
+
+                <div class="dato-recuperado">
+                    <span class="dato-recuperado-etiqueta">MODALIDAD DE PARTICIPACIÓN</span>
+                    <strong class="dato-recuperado-valor">Dance Cover grupal</strong>
+                </div>
+
+                <p class="nota-pequena">Información recuperada de tu cuenta.</p>
+            </fieldset>
+
+            <fieldset class="seccion-formulario">
+                <legend>2. INFORMACIÓN DE LA PRESENTACIÓN</legend>
+
+                <div class="campo-formulario">
+                    <label for="nombre-presentacion">Nombre de la presentación</label>
+                    <input type="text" id="nombre-presentacion" name="nombrePresentacion" 
+                    placeholder='Ej. NOMBRE DE GRUPO - "BTS WORLD TOUR MEDLEY"'>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="canciones">Canción o canciones que interpretarás</label>
+                    <input type="text" id="canciones" name="canciones" 
+                    placeholder="Ej. Dynamite, Butter, DNA...">
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="tipo-presentacion">Tipo de presentación</label>
+                    <select id="tipo-presentacion" name="tipoPresentacion">
+                        <option value="" selected disabled>Seleccionar</option>
+                        <option value="cover-unico">Coreografía de la canción original</option>
+                        <option value="cover-unico">Remix</option>
+                        <option value="medley-mashup">Medley / Mashup</option>
+                    </select>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="duracion">Duración aproximada</label>
+                    <input type="text" id="duracion" name="duracion"
+                        placeholder="Ej. 3 minutos y 30 segundos">
+                </div>
+            </fieldset>
+
+            <fieldset class="seccion-formulario">
+                <legend>3. PISTA DE AUDIO</legend>
+                <p class="descripcion-seccion">
+                    Adjunta el archivo que utilizarás durante tu presentación.
+                </p>
+
+                <div class="zona-archivo">
+                    <div class="icono-audio">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <p class="zona-titulo">Arrastra tu archivo aquí</p>
+                    <p class="zona-subtitulo">O selecciona un archivo desde tu dispositivo</p>
+                    <label for="archivo-audio" class="boton-seleccionar-archivo">Seleccionar archivo</label>
+                    <input type="file" id="archivo-audio" name="archivoAudio" accept=".mp3,audio/mpeg" hidden>
+                    <p class="zona-limite">MP3 · Máximo 20 MB</p>
+                </div>
+
+                <p class="nota-pequena">Asegúrate de enviar la versión definitiva de tu pista.</p>
+            </fieldset>
+
+            <fieldset class="seccion-formulario">
+                <legend>4. INFORMACIÓN ADICIONAL</legend>
+
+                <div class="campo-formulario">
+                    <input type="text" id="info-adicional" name="infoAdicional"
+                        placeholder="¿Hay algo que debamos saber sobre tu presentación? (Opcional)">
+                </div>
+            </fieldset>
+
+            <button type="submit" class="boton-enviar-postulacion">Enviar postulación</button>
+
+        </form>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +148,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

@@ -59,6 +59,8 @@
     --s128: 128px;
     --s136: 136px;
     --s184: 184px;
+    --s200: 200px;
+    --s258: 258px;
     --s280: 280px;
 
     /* PÁGINA */
@@ -225,6 +227,26 @@ img {
     font-size: var(--font-caption-M);
 }
 
+.menu-hamburguesa {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--s4);
+    width: var(--s40);
+    height: var(--s40);
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-hamburguesa span {
+    display: block;
+    width: var(--s24);
+    height: 2px;
+    background-color: var(--text-white);
+    transition: 0.3s;
+}
 
 /*CELULAR */
 
@@ -237,6 +259,63 @@ img {
     .logo {
         gap: var(--s16);
     }*/
+
+    .site-header {
+        position: relative;
+        z-index: 100;
+    }
+
+    .logo {
+        gap: var(--s16);
+    }
+
+    .menu-hamburguesa {
+        display: flex;
+    }
+
+    .main-navigation {
+        display: block;
+        position: fixed;
+        top: var(--s88);
+        right: 0;
+        left: auto;
+        width: 100%;
+        height: calc(100vh - var(--s88));
+        padding: var(--s32) var(--s24);
+        background-color: var(--background-white);
+        color: var(--text-dark);
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+        overflow-y: auto;
+        z-index: 99;
+    }
+
+    .main-navigation.abierto {
+        transform: translateX(0);
+    }
+
+    .main-navigation ul {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: var(--s24);
+    }
+
+    .main-navigation a {
+        padding: var(--s8) 0;
+        background-color: transparent;
+        color: var(--text-dark);
+        border: none;
+        border-radius: 0;
+        font-size: var(--font-body-L);
+        font-weight: 500;
+        text-align: right;
+    }
+
+    .main-navigation a:hover, .main-navigation .activo {
+        background-color: transparent;
+        color: var(--background-blue);
+        border-color: transparent;
+    }
 
     .site-footer {
         flex-direction: column;

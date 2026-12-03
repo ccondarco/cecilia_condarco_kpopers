@@ -1,0 +1,277 @@
+/* ------- STYLE EVENTOS Y CONVOCATORIAS ------- */
+
+.eventos-pagina {
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto;
+}
+
+.eventos-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--s32);
+    margin-bottom: var(--s32);
+}
+
+.intro-texto h1 {
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+    font-size: var(--font-title-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.intro-texto p {
+    font-size: var(--font-body-L);
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    gap: var(--s16);
+
+    width: 300px;
+    min-height: var(--s16);
+    padding: var(--s4) var(--s16);
+
+    border: 1px solid var(--text-dark);
+    border-radius: var(--s24);
+}
+
+.lupa {
+    font-size: var(--font-title-XS);
+}
+
+.buscador input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+}
+
+.calendario-eventos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--s32) var(--s40);
+    margin-bottom: var(--s64);
+}
+
+.evento-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--s24);
+}
+
+.fecha-badge {
+    width: var(--s112);
+    height: var(--s112);
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--background-dark-blue);
+    color: var(--text-white);
+    border-radius: var(--s16);
+}
+
+.fecha-badge .mes {
+    font-size: var(--font-caption-L);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.fecha-badge .dia {
+    font-size: var(--font-title-L);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.evento-info h3 {
+    font-size: var(--font-body-L);
+    font-weight: 700;
+    margin-bottom: var(--s4);
+}
+
+.evento-info h3 a:hover {
+    color: var(--background-blue);
+}
+
+.evento-subtitulo {
+    font-size: var(--font-caption-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.evento-lugar {
+    font-size: var(--font-caption-L);
+    font-weight: 600;
+    margin-bottom: var(--s16);
+}
+
+.evento-descripcion {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s16);
+}
+
+.evento-hora {
+    font-size: var(--font-caption-L);
+    font-weight: 500;
+}
+
+.convocatorias-abiertas {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s24);
+}
+
+.convocatorias-header h2 {
+    display: inline-block;
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+    font-size: var(--font-title-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.convocatorias-header p {
+    font-size: var(--font-body-L);
+    margin-bottom: var(--s8);
+}
+
+.convocatoria-card {
+    display: flex;
+    align-items: center;
+    gap: var(--s24);
+
+    padding: var(--s24);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s64);
+    background-color: var(--background-white);
+}
+
+.convocatoria-imagen {
+    width: var(--s136);
+    height: var(--s136);
+    flex-shrink: 0;
+    background-color: var(--background-pink);
+    border-radius: 50%;
+}
+
+.convocatoria-cuerpo {
+    flex: 1;
+}
+
+.convocatoria-cuerpo h3 {
+    font-size: var(--font-body-L);
+    font-weight: 700;
+    margin-bottom: var(--s8);
+}
+
+.convocatoria-cuerpo h3 a:hover {
+    color: var(--background-blue);
+}
+
+.convocatoria-texto {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s16);
+}
+
+.convocatoria-fecha {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s4);
+}
+
+.convocatoria-vence {
+    font-size: var(--font-caption-L);
+    font-weight: 600;
+}
+
+.convocatoria-accion {
+    width: 260px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--s16);
+
+    padding: var(--s24);
+    background-color: var(--primary-40);
+    color: var(--text-white);
+    border-radius: var(--s24);
+}
+
+.convocatoria-modalidad {
+    font-size: var(--font-caption-L);
+}
+
+.boton-convocatoria {
+    display: inline-block;
+    padding: var(--s8) var(--s16);
+
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    font-size: var(--font-caption-L);
+    font-weight: 500;
+    border-radius: var(--s24);
+    transition: 0.3s;
+}
+
+.boton-convocatoria:hover {
+    background-color: var(--background-dark-blue);
+    color: var(--text-white);
+}
+
+/* CELULAR */
+
+@media (max-width: 700px) {
+    .eventos-pagina {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .eventos-intro {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--s24);
+    }
+
+    .intro-texto h1, .convocatorias-header h2 {
+        font-size: var(--font-title-S);
+    }
+
+    .buscador {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .calendario-eventos {
+        grid-template-columns: 1fr;
+        gap: var(--s32);
+    }
+
+    .convocatoria-card {
+        flex-direction: column;
+        align-items: stretch;
+        border-radius: var(--s24);
+        padding: var(--s24);
+    }
+
+    .convocatoria-imagen {
+        align-self: center;
+        width: var(--s112);
+        height: var(--s112);
+    }
+
+    .convocatoria-accion {
+        width: 100%;
+    }
+}

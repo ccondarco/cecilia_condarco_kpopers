@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Editar Perfil - Portafolio </title>
+    <title>La Escena K | Editar Perfil - Portafolio</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/14-style-editar-portafolio.css">
 </head>
 <body>
 
@@ -15,25 +15,78 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
                 <li><a href="02-menu-artistas.html">Explorar Artistas</a></li>
-                <li><a href="05-eventos.html" class="activo">Eventos y Convocatorias</a></li>
-                <li><a href="10-login.html">Iniciar Sesión / Registrarse</a></li>
+                <li><a href="05-eventos.html">Eventos y Convocatorias</a></li>
+                <li><a href="12-perfil-vacio.html" class="activo">Mi Cuenta</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main>
+        <div class="editar-portafolio-contenedor">
+            <nav class="breadcrumb">
+                <a href="01-index.html">Inicio</a>
+                <span>›</span>
+                <a href="12-perfil-vacio.html">Mi Cuenta</a>
+                <span>›</span>
+                <span>Editar perfil</span>
+            </nav>
 
-        <nav class="breadcrumb">
-            <a href="01-index.html">Inicio</a>
-            <span>›</span>
-            <span>Eventos y Convocatorias</span>
+            <section class="editar-portafolio-intro">
+                <h1>Edita tu portafolio</h1>
+                <p>Comparte fotografías y videos de tus presentaciones para mostrar tu talento y trayectoria a la comunidad. Puedes actualizar tu portafolio cuando quieras.</p>
+            </section>
+        </div>
+
+        <nav class="perfil-tabs">
+            <a href="13-editar-detalles.html">Detalles</a>
+            <a href="14-editar-portafolio.html" class="tab-activa">Portafolio multimedia</a>
+            <a href="15-editar-postulaciones.html">Postulaciones</a>
+            <a href="16-editar-pistas-audio.html">Pistas de Audio</a>
         </nav>
 
+        <div class="editar-portafolio-contenedor">
+            <form class="formulario-editar-portafolio" action="12-perfil-vacio.html" method="get">
 
+                <div class="campo-descripcion-portafolio">
+                    <label for="descripcion-portafolio">¿Alguna descripción que quieras añadir sobre tu portafolio?</label>
+                    <textarea id="descripcion-portafolio" name="descripcionPortafolio" rows="4" placeholder="(Opcional)"></textarea>
+                </div>
+
+                <section class="bloque-multimedia">
+                    <h2>Fotografías</h2>
+                    <p class="nota-personalizar">Puedes personalizar el nombre de esta sección.</p>
+
+                    <label for="subir-fotografias" class="caja-agregar-fotos">
+                        <span>+</span>
+                    </label>
+                    <input type="file" id="subir-fotografias" name="fotografias" accept="image/*" multiple hidden>
+                </section>
+
+                <section class="bloque-multimedia">
+                    <h2>Videos</h2>
+                    <p class="nota-personalizar">Puedes personalizar el nombre de esta sección.</p>
+
+                    <label for="subir-videos" class="caja-agregar-videos">
+                        <span>+</span>
+                    </label>
+                    <input type="file" id="subir-videos" name="videos" accept="video/*" multiple hidden>
+                </section>
+
+                <div class="barra-acciones-inferior">
+                    <button type="submit" class="boton-guardar">Guardar cambios</button>
+                    <a href="12-perfil-vacio.html" class="boton-cancelar">Cancelar</a>
+                </div>
+            </form>
+        </div>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +104,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

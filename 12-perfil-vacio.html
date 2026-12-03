@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Perfil de Artista </title>
+    <title>La Escena K | Mi Cuenta</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/12-style-perfil-vacio.css">
 </head>
 <body>
 
@@ -15,25 +15,80 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
                 <li><a href="02-menu-artistas.html">Explorar Artistas</a></li>
-                <li><a href="05-eventos.html" class="activo">Eventos y Convocatorias</a></li>
-                <li><a href="10-login.html">Iniciar Sesión / Registrarse</a></li>
+                <li><a href="05-eventos.html">Eventos y Convocatorias</a></li>
+                <li><a href="12-perfil-vacio.html" class="activo">Mi Cuenta</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main>
+        <div class="perfil-vacio-contenedor">
+            <nav class="breadcrumb">
+                <a href="01-index.html">Inicio</a>
+                <span>›</span>
+                <span>Mi Cuenta</span>
+            </nav>
 
-        <nav class="breadcrumb">
-            <a href="01-index.html">Inicio</a>
-            <span>›</span>
-            <span>Eventos y Convocatorias</span>
+            <section class="perfil-intro-vacio">
+                <div class="perfil-vacio-identidad">
+                    <div class="foto-perfil-grupo-vacio">
+                        <span>Sin imagen</span>
+                    </div>
+
+                    <div class="perfil-datos-vacio">
+                        <h1>K-PULSE</h1>
+                    </div>
+                </div>
+
+                <a href="13-editar-detalles.html" class="boton-editar-perfil">EDITA TU PERFIL</a>
+            </section>
+        </div>
+
+        <nav class="perfil-tabs">
+            <a href="#detalles-vacio" class="tab-activa">Detalles</a>
+            <a href="14-edicion-portafolio.html">Portafolio multimedia</a>
         </nav>
 
+        <div class="perfil-vacio-contenedor">
+            <section class="perfil-vacio-cuerpo" id="detalles-vacio">
+                <aside class="galeria-vacia">
+                    <div class="marco-vacio-portada">
+                        <span>Sin imagen</span>
+                    </div>
+                </aside>
 
+                <div class="perfil-vacio-secciones">
+                    <section class="bloque-vacio">
+                        <h2>Descripción</h2>
+                        <p class="texto-vacio">Aún no has añadido una descripción.</p>
+                    </section>
+
+                    <section class="bloque-vacio">
+                        <h2>Integrantes</h2>
+                        <div class="tarjeta-integrante-vacio">
+                            <div class="foto-integrante-vacio">
+                                <span>Sin imagen</span>
+                            </div>
+                            <p class="texto-vacio">Aún no has añadido información de tus integrantes.</p>
+                        </div>
+                    </section>
+
+                    <section class="bloque-vacio">
+                        <h2>Contacto</h2>
+                        <p class="texto-vacio">Aún no has añadido medios de contacto.</p>
+                    </section>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +106,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

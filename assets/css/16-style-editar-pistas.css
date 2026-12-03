@@ -1,0 +1,221 @@
+/* ------- STYLE EDITAR PERFIL PISTAS ------- */
+
+.pistas-cuenta-contenedor {
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto var(--s24);
+}
+
+.pistas-cuenta-intro {
+    margin-bottom: var(--s16);
+}
+
+.pistas-cuenta-intro h1 {
+    display: inline-block;
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+    font-size: var(--font-title-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.pistas-cuenta-intro p {
+    font-size: var(--font-body-L);
+}
+
+.perfil-tabs {
+    display: flex;
+    justify-content: center;
+    gap: var(--s32);
+    width: 100%;
+    padding: var(--s8);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.perfil-tabs a {
+    padding: var(--s8) var(--s16);
+    font-size: var(--font-body-M);
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+.perfil-tabs a:hover, .perfil-tabs .tab-activa {
+    opacity: 1;
+    border-bottom: 2px solid var(--background-pink);
+}
+
+.seccion-mis-pistas {
+    padding: var(--s32) 0;
+}
+
+.mis-pistas-header {
+    margin-bottom: var(--s24);
+}
+
+.mis-pistas-header h2 {
+    display: inline-block;
+    font-size: var(--font-body-L);
+    font-weight: 600;
+    padding-bottom: var(--s8);
+    margin-bottom: var(--s8);
+    border-bottom: 2px solid var(--background-dark-blue);
+}
+
+.mis-pistas-header p {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s16);
+}
+
+.filtros-pistas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--s8);
+}
+
+.filtros-pistas button {
+    padding: var(--s8) var(--s16);
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s24);
+    font-family: var(--font-principal);
+    font-size: var(--font-caption-L);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtros-pistas button:hover, .filtros-pistas .filtro-pista-activo {
+    background-color: var(--background-pink);
+    border-color: var(--background-pink);
+    color: var(--text-white);
+}
+
+.pista-item-card {
+    padding: var(--s24);
+    margin-bottom: var(--s24);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s24);
+    background-color: var(--background-white);
+}
+
+.pista-etiqueta-nombre {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s4);
+}
+
+.pista-archivo-titulo {
+    font-size: var(--font-body-L);
+    font-weight: 700;
+    margin-bottom: var(--s16);
+}
+
+.pista-ficha-tecnica {
+    display: flex;
+    align-items: center;
+    gap: var(--s8);
+    padding: var(--s8) var(--s16);
+    margin-bottom: var(--s24);
+    background-color: var(--primary-40);
+    color: var(--text-white);
+    border-radius: var(--s8);
+    font-size: var(--font-caption-L);
+    font-weight: 500;
+}
+
+.pista-datos-lista .pista-detalle-fila {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+    margin-bottom: var(--s24);
+}
+
+.pista-datos-lista p {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--s16);
+    font-size: var(--font-caption-L);
+}
+
+.pista-datos-lista p strong {
+    font-weight: 400;
+    color: var(--text-dark);
+}
+
+.pista-datos-lista p span {
+    text-align: right;
+}
+
+.pista-acciones {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: var(--s16);
+}
+
+.boton-pista-accion {
+    display: inline-block;
+    padding: var(--s8) var(--s24);
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s16);
+    font-size: var(--font-caption-L);
+    transition: 0.3s;
+}
+
+.boton-pista-accion:hover {
+    background-color: var(--primary-10);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .pistas-cuenta-contenedor {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .pistas-cuenta-intro h1 {
+        font-size: var(--font-title-S);
+    }
+
+    .perfil-tabs {
+        flex-wrap: wrap;
+        gap: var(--s8);
+    }
+
+    .perfil-tabs a {
+        font-size: var(--font-caption-L);
+        padding: var(--s8);
+    }
+
+    .seccion-mis-pistas {
+        padding: var(--s16) 0;
+    }
+
+    .filtros-pistas {
+        justify-content: flex-start;
+    }
+
+    .pista-datos-lista p {
+        flex-direction: column;
+        gap: var(--s4);
+    }
+
+    .pista-datos-lista p span {
+        text-align: left;
+    }
+
+    .pista-acciones {
+        flex-direction: column;
+    }
+
+    .boton-pista-accion {
+        text-align: center;
+        width: 100%;
+    }
+}

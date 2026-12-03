@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Detalle Evento </title>
+    <title>La Escena K | Detalles de Evento</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/06-style-detalle-evento.css">
 </head>
 <body>
 
@@ -15,6 +15,11 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
@@ -25,14 +30,118 @@
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main class="detalle-evento-pagina">
 
         <nav class="breadcrumb">
             <a href="01-index.html">Inicio</a>
             <span>›</span>
-            <span>Eventos y Convocatorias</span>
+            <a href="05-eventos.html">Eventos y Convocatorias</a>
+            <span>›</span>
+            <span>Detalles de Evento</span>
         </nav>
 
+        <section class="ficha-evento">
+            <div class="evento-portada">
+                <img src="assets/images/evento-army-experience.jpg" alt="Portada del evento ARMY EXPERIENCE">
+            </div>
+
+            <header class="evento-encabezado">
+                <h1>ARMY EXPERIENCE</h1>
+                <h2>BTS WORLD TOUR ARIRANG - LIVE VIEWING</h2>
+                <p class="organizador">
+                    Organizado por <strong>BTS La Paz BOLIVIA</strong>, Fanclub oficial de Bolivia en La Paz
+                </p>
+            </header>
+
+            <section class="datos-clave">
+                <div class="dato-caja">
+                    <span class="dato-etiqueta">HORA</span>
+                    <span class="dato-valor">A partir de las 18:00</span>
+                </div>
+
+                <div class="dato-caja">
+                    <span class="dato-etiqueta">FECHA</span>
+                    <span class="dato-valor">24 de OCTUBRE de 2026</span>
+                </div>
+
+                <div class="dato-caja">
+                    <span class="dato-etiqueta">PRECIO DE ENTRADA</span>
+                    <span class="dato-valor">Gratis</span>
+                </div>
+
+                <div class="dato-caja dato-caja-ancha">
+                    <span class="dato-etiqueta">LUGAR</span>
+                    <span class="dato-valor">MEGACENTER Irpavi</span>
+                    <span class="dato-subvalor">Av. Rafael Pabón, IRPAVI, La Paz, Bolivia</span>
+                </div>
+            </section>
+
+            <section class="sobre-evento">
+                <h3>SOBRE EL EVENTO</h3>
+                <p>¡Prepárate para vivir la experiencia de BTS en pantalla grande!</p>
+                <p>
+                    BTS La Paz BOLIVIA te invita a disfrutar de una proyección especial del BTS WORLD TOUR ARIRANG, transmitida en exclusiva desde Buenos Aires, Argentina.
+                </p>
+                <p>
+                    Pero la experiencia no termina con la proyección. Hemos preparado diferentes actividades para compartir, disfrutar y celebrar juntos nuestra pasión por BTS.
+                </p>
+
+                <h4>ACTIVIDADES</h4>
+                <ul>
+                    <li>Random Dance.</li>
+                    <li>Presentaciones de K-pop Dance Cover.</li>
+                    <li>Intercambio de freebies.</li>
+                    <li>Dinámicas y sorpresas.</li>
+                    <li>¡Mucho más!</li>
+                </ul>
+
+                <p class="aviso-evento">
+                    ¡No olvides traer tu lightstick y tus ganas de disfrutar!💜
+                </p>
+            </section>
+
+            <section class="caja-participar">
+                <h3>¿QUIERES PARTICIPAR?</h3>
+                <p>Este evento cuenta con una convocatoria abierta para agrupaciones de K-pop dance cover.</p>
+                <a href="07-detalle-convocatoria.html" class="boton-primario">Ver convocatoria</a>
+            </section>
+
+
+            <section class="informacion-organizador">
+                <h3>Información Adicional del Organizador</h3>
+                <div class="contacto-lista">
+                    <p>
+                        <strong>WhatsApp:</strong>
+                        <span>+591 61151529</span>
+                    </p>
+                    <p>
+                        <strong>Grupo de WhatsApp:</strong>
+                        <span><a href="https://chat.whatsapp.com/DIPAY7zKA8S4D51d94yENX" target="_blank">
+                            https://chat.whatsapp.com/DIPAY7zKA8S4D51d94yENX</a></span>
+                    </p>
+                    <p>
+                        <strong>Facebook:</strong>
+                        <span><a href="https://www.facebook.com/BTSARMYLaPaz/" target="_blank">@BTSARMYLaPaz</a></span>
+                    </p>
+                    <p>
+                        <strong>TikTok:</strong>
+                        <span><a href="https://www.tiktok.com/@btslapaz" target="_blank">@btslapaz</a></span>
+                    </p>
+                    <p>
+                        <strong>Instagram:</strong>
+                        <span><a href="https://www.instagram.com/BTSBolivia/">@BTSBolivia</a></span>
+                    </p>
+                    <p>
+                        <strong>X (Twitter):</strong>
+                        <span><a href="https://x.com/BTSLaPaz">@BTSLaPaz</a></span>
+                    </p>
+                    <p>
+                        <strong>Correo electrónico:</strong>
+                        <span>btsarmyboliviaoficial@gmail.com</span>
+                    </p>
+                </div>
+            </section>
+        </section>
 
     </main>
 
@@ -51,6 +160,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

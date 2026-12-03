@@ -1,0 +1,277 @@
+/* ------- STYLE EDITAR PERFIL POSTULACIONES ------- */
+
+.postulaciones-cuenta-contenedor {
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto var(--s24);
+}
+
+.postulaciones-cuenta-intro {
+    margin-bottom: var(--s16);
+}
+
+.postulaciones-cuenta-intro h1 {
+    display: inline-block;
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+    font-size: var(--font-title-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.postulaciones-cuenta-intro p {
+    font-size: var(--font-body-L);
+}
+
+.perfil-tabs {
+    display: flex;
+    justify-content: center;
+    gap: var(--s32);
+    width: 100%;
+    padding: var(--s8);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.perfil-tabs a {
+    padding: var(--s8) var(--s16);
+    font-size: var(--font-body-M);
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+.perfil-tabs a:hover, .perfil-tabs .tab-activa {
+    opacity: 1;
+    border-bottom: 2px solid var(--background-pink);
+}
+
+.seccion-mis-postulaciones {
+    padding: var(--s32) 0;
+}
+
+.mis-postulaciones-header {
+    margin-bottom: var(--s24);
+}
+
+.mis-postulaciones-header h2 {
+    display: inline-block;
+    font-size: var(--font-body-L);
+    font-weight: 600;
+    padding-bottom: var(--s8);
+    margin-bottom: var(--s8);
+    border-bottom: 2px solid var(--background-dark-blue);
+}
+
+.mis-postulaciones-header p {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s16);
+}
+
+.filtros-estado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--s8);
+}
+
+.filtros-estado button {
+    padding: var(--s8) var(--s16);
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s24);
+    font-family: var(--font-principal);
+    font-size: var(--font-caption-L);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtros-estado button:hover, .filtros-estado .filtro-estado-activo {
+    background-color: var(--background-pink);
+    border-color: var(--background-pink);
+    color: var(--text-white);
+}
+
+.postulacion-item-card {
+    padding: var(--s24);
+    margin-bottom: var(--s24);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s24);
+    background-color: var(--background-white);
+}
+
+.postulacion-item-cuerpo {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--s24);
+    margin-bottom: var(--s16);
+}
+
+.postulacion-imagen {
+    width: var(--s136);
+    height: var(--s136);
+    flex-shrink: 0;
+    background-color: var(--background-pink);
+    border-radius: var(--s16);
+}
+
+.postulacion-detalles {
+    flex: 1;
+}
+
+.postulacion-titulo-fila {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--s16);
+    margin-bottom: var(--s16);
+}
+
+.postulacion-titulo-fila h3 {
+    font-size: var(--font-body-L);
+    font-weight: 600;
+}
+
+.insignia-estado-aprobada {
+    padding: var(--s8) var(--s16);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s16);
+    font-size: var(--font-caption-M);
+    white-space: nowrap;
+}
+
+.insignia-estado-finalizada {
+    padding: var(--s8) var(--s16);
+    background-color: var(--primary-40);
+    color: var(--text-white);
+    border-radius: var(--s16);
+    font-size: var(--font-caption-M);
+    white-space: nowrap;
+}
+
+.postulacion-meta-lista .fechas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+}
+
+.postulacion-meta-lista p {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--s16);
+    font-size: var(--font-caption-L);
+}
+
+.postulacion-meta-lista p strong {
+    font-weight: 400;
+    color: var(--text-dark);
+}
+
+.postulacion-meta-lista p span {
+    text-align: right;
+    font-weight: 500;
+}
+
+.postulacion-acciones {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: var(--s16);
+}
+
+.boton-accion-secundario {
+    display: inline-block;
+    padding: var(--s8) var(--s24);
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s16);
+    font-size: var(--font-caption-L);
+    transition: 0.3s;
+}
+
+.boton-accion-secundario:hover {
+    background-color: var(--primary-10);
+}
+
+.boton-accion-oscuro {
+    padding: var(--s8) var(--s24);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+    border: none;
+    border-radius: var(--s16);
+    font-family: var(--font-principal);
+    font-size: var(--font-caption-L);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-accion-oscuro:hover {
+    background-color: var(--background-dark-blue);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .postulaciones-cuenta-contenedor {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .postulaciones-cuenta-intro h1 {
+        font-size: var(--font-title-S);
+    }
+
+    .perfil-tabs {
+        flex-wrap: wrap;
+        gap: var(--s8);
+    }
+
+    .perfil-tabs a {
+        font-size: var(--font-caption-L);
+        padding: var(--s8);
+    }
+
+    .seccion-mis-postulaciones {
+        padding: var(--s16) 0;
+    }
+
+    .filtros-estado {
+        justify-content: flex-start;
+    }
+
+    .postulacion-item-cuerpo {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .postulacion-imagen {
+        align-self: center;
+        width: var(--s112);
+        height: var(--s112);
+    }
+
+    .postulacion-titulo-fila {
+        flex-direction: column;
+    }
+
+    .postulacion-meta-lista p {
+        flex-direction: column;
+        gap: var(--s4);
+    }
+
+    .postulacion-meta-lista p span {
+        text-align: left;
+    }
+
+    .postulacion-acciones {
+        flex-direction: column;
+    }
+
+    .boton-accion-secundario, .boton-accion-oscuro {
+        text-align: center;
+        width: 100%;
+    }
+}

@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Confirmación Postulación </title>
+    <title>La Escena K | Confirmación de Postulación</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/09-style-confirmacion-postulacion.css">
 </head>
 <body>
 
@@ -15,6 +15,11 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
@@ -25,15 +30,108 @@
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main class="confirmacion-pagina">
 
         <nav class="breadcrumb">
             <a href="01-index.html">Inicio</a>
             <span>›</span>
-            <span>Eventos y Convocatorias</span>
+            <a href="05-eventos.html">Eventos y Convocatorias</a>
+            <span>›</span>
+            <a href="08-postulacion.html">Postulación a Evento</a>
+            <span>›</span>
+            <span>Confirmación de Postulación</span>
         </nav>
 
+        <section class="tarjeta-confirmacion">
+            <header class="confirmacion-cabecera">
+                <h1>¡Postulación recibida!</h1>
+                <p>Tu inscripción a ARMY EXPERIENCE ha sido registrada correctamente en La Escena K.</p>
+            </header>
 
+            <section class="resumen-postulacion">
+                <h2>Resumen de tu postulación</h2>
+
+                <div class="evento-resumen-titulo">
+                    <h3>ARMY EXPERIENCE</h3>
+                    <h4>BTS WORLD TOUR ARIRANG - LIVE VIEWING</h4>
+                    <p class="resumen-meta">Convocatoria de Dance Cover · La Paz, Bolivia</p>
+                    <p class="resumen-organizador">
+                        Organizado por <strong>BTS La Paz BOLIVIA</strong>, Fanclub oficial de Bolivia en La Paz
+                    </p>
+                </div>
+
+                <section class="bloque-azul-resumen">
+                    <div class="bloque-azul-cabecera">
+                        <h3>Información de la convocatoria</h3>
+                        <a href="07-detalle-convocatoria.html" class="boton-secundario-claro">Ir a la página de convocatoria</a>
+                    </div>
+
+                    <div class="lista-resumen">
+                        <p>
+                            <strong>• Fecha:</strong>
+                            <span>24 de octubre de 2026</span>
+                        </p>
+                        <p>
+                            <strong>• Lugar:</strong>
+                            <span>MEGACENTER Irpavi</span>
+                        </p>
+                        <p>
+                            <strong>• Categorías de participación:</strong>
+                            <span>Dance Cover grupal | Dance cover solista</span>
+                        </p>
+                    </div>
+                </section>
+
+                <section class="bloque-azul-resumen">
+                    <h3>Tu postulación</h3>
+
+                    <div class="lista-resumen">
+                        <p>
+                            <strong>• Agrupación:</strong>
+                            <span>K-PULSE</span>
+                        </p>
+                        <p>
+                            <strong>• Categoría inscrita:</strong>
+                            <span>Dance Cover Grupal</span>
+                        </p>
+                        <p>
+                            <strong>• Presentación:</strong>
+                            <span>K-PULSE's ARIRANG Tour Medley</span>
+                        </p>
+                        <p>
+                            <strong>• Canciones interpretadas:</strong>
+                            <span>Hooligan, Aliens, FYA</span>
+                        </p>
+                        <p>
+                            <strong>• Tipo de Presentación:</strong>
+                            <span>Medley / Mashup</span>
+                        </p>
+                        <p>
+                            <strong>• Pista de audio:</strong>
+                            <span>BTS_ARIRANG_Medley.mp3</span>
+                        </p>
+                        <p>
+                            <strong>• Duración de pista de audio:</strong>
+                            <span>4 minutos y 47 segundos</span>
+                        </p>
+                    </div>
+                </section>
+            </section>
+
+            <section class="estado-postulacion">
+                <h2>Estado de la postulación</h2>
+                <span class="insignia-estado">En revisión</span>
+            </section>
+
+            <section class="cierre-confirmacion">
+                <p class="cierre-destacado"><strong>¡Listo! Tu postulación ha sido registrada correctamente.</strong></p>
+                <p class="cierre-texto">
+                    Puedes consultar los detalles y mantenerte al tanto de cualquier actualización desde la sección de Postulaciones 
+                    en tu perfil.
+                </p>
+                <a href="05-eventos.html" class="boton-hecho">Hecho</a>
+            </section>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +149,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

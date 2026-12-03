@@ -1,0 +1,127 @@
+/* ------- STYLE INICIO DE SESIÓN ------- */
+
+.acceso-pagina {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--s48) 5%;
+    background-color: var(--background-blue);
+}
+
+.tarjeta-acceso {
+    width: 100%;
+    max-width: 480px;
+    padding: var(--s40);
+    border: 1px solid var(--text-white);
+    border-radius: var(--s32);
+    background-color: var(--background-blue);
+    color: var(--text-white);
+}
+
+.tarjeta-acceso h1 {
+    text-align: center;
+    font-size: var(--font-title-S);
+    font-weight: 700;
+    margin-bottom: var(--s4);
+}
+
+.subtitulo-acceso {
+    text-align: center;
+    font-size: var(--font-body-M);
+    margin-bottom: var(--s24);
+}
+
+.formulario-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s16);
+}
+
+.campo-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+}
+
+.campo-acceso label {
+    font-size: var(--font-caption-L);
+    font-weight: 500;
+}
+
+.campo-acceso input {
+    width: 100%;
+    padding: var(--s16);
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    color: var(--text-dark);
+    background-color: var(--background-white);
+
+    border: none;
+    border-radius: var(--s24);
+}
+
+.campo-acceso input::placeholder {
+    color: var(--text-grey);
+    font-size: var(--font-caption-L);
+}
+
+.enlace-recuperar {
+    align-self: flex-end;
+    font-size: var(--font-caption-M);
+    color: var(--text-dark);
+}
+
+.enlace-recuperar:hover {
+    text-decoration: underline;
+}
+
+.boton-acceso-principal {
+    width: 100%;
+    padding: var(--s16);
+    margin-top: var(--s8);
+
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    font-weight: 600;
+
+    border: none;
+    border-radius: var(--s24);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-acceso-principal:hover {
+    background-color: var(--background-dark-blue);
+    color: var(--text-white);
+}
+
+.pie-acceso {
+    margin-top: var(--s24);
+    text-align: center;
+    font-size: var(--font-caption-L);
+    color: var(--text-dark);
+}
+
+.pie-acceso a {
+    font-weight: 600;
+}
+
+.pie-acceso a:hover {
+    text-decoration: underline;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .acceso-pagina {
+        padding: var(--s24);
+    }
+
+    .tarjeta-acceso {
+        padding: var(--s24);
+        border-radius: var(--s24);
+    }
+}

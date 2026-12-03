@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Editar Perfil - Detalles </title>
+    <title>La Escena K | Editar Perfil - Detalles</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/13-style-editar-detalles.css">
 </head>
 <body>
 
@@ -15,25 +15,200 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
                 <li><a href="02-menu-artistas.html">Explorar Artistas</a></li>
-                <li><a href="05-eventos.html" class="activo">Eventos y Convocatorias</a></li>
-                <li><a href="10-login.html">Iniciar Sesión / Registrarse</a></li>
+                <li><a href="05-eventos.html">Eventos y Convocatorias</a></li>
+                <li><a href="12-perfil-vacio.html" class="activo">Mi Cuenta</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main>
+        <form class="formulario-edicion-detalles" action="12-perfil-vacio.html" method="get">
+            <div class="edicion-contenedor">
+                <nav class="breadcrumb">
+                    <a href="01-index.html">Inicio</a>
+                    <span>›</span>
+                    <a href="12-perfil-vacio.html">Mi Cuenta</a>
+                    <span>›</span>
+                    <span>Editar perfil</span>
+                </nav>
 
-        <nav class="breadcrumb">
-            <a href="01-index.html">Inicio</a>
-            <span>›</span>
-            <span>Eventos y Convocatorias</span>
-        </nav>
+                <section class="edicion-intro">
+                    <h1>Edita tu perfil</h1>
+                    <p>Completa la información de tu agrupación para que otros usuarios puedan conocerte. 
+                        Puedes actualizarla cuando quieras.</p>
+                </section>
 
+                <section class="datos-generales-grid">
+                    <div class="subir-foto-perfil">
+                        <span class="etiqueta-superior">Foto de perfil</span>
+                        <label for="input-foto-perfil" class="boton-subir-foto-grupo">
+                            <span>+</span>
+                        </label>
+                        <input type="file" id="input-foto-perfil" name="fotoPerfil" accept="image/*" hidden>
+                        <p class="ayuda-pequena">Añade el logotipo o imagen de tu agrupación.</p>
+                    </div>
 
+                    <div class="campos-principales">
+                        <div class="campo-edicion">
+                            <label for="nombre-agrupacion">Nombre de la agrupación o nombre artístico</label>
+                            <input type="text" id="nombre-agrupacion" name="nombreAgrupacion" value="K-PULSE">
+                        </div>
+
+                        <div class="campo-edicion">
+                            <label for="ciudad-origen">Ciudad de origen</label>
+                            <input type="text" id="ciudad-origen" name="ciudadOrigen" placeholder="Ej. La Paz">
+                        </div>
+
+                        <div class="campo-edicion">
+                            <label for="numero-integrantes">Número de integrantes</label>
+                            <input type="number" id="numero-integrantes" name="numeroIntegrantes" min="1" placeholder="Ej. 3">
+                        </div>
+
+                        <div class="campo-edicion">
+                            <label for="anio-formacion">Año de formación</label>
+                            <input type="number" id="anio-formacion" name="anioFormacion" min="1990" max="2026" placeholder="Ej. 2020">
+                        </div>
+
+                        <div class="campo-edicion">
+                            <span class="etiqueta-campo">¿Qué tipo de coreografías realiza tu agrupación?</span>
+                            <div class="pildoras-estilo">
+                                <button type="button">Girl Groups</button>
+                                <button type="button">Boy Groups</button>
+                                <button type="button">Co-ed Groups</button>
+                                <button type="button">Solo</button>
+                                <button type="button">Otros</button>
+                            </div>
+                            <p class="ayuda-pequena">Selecciona los tipos de artistas o agrupaciones cuyas coreografías interpretan</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <nav class="perfil-tabs">
+                <a href="13-editar-detalles.html" class="tab-activa">Detalles</a>
+                <a href="14-editar-portafolio.html">Portafolio multimedia</a>
+                <a href="15-editar-postulaciones.html">Postulaciones</a>
+                <a href="16-editar-pistas-audio.html">Pistas de Audio</a>
+            </nav>
+
+            <div class="edicion-contenedor">
+                <div class="cuerpo-edicion-detalles">
+                    <aside class="columna-destacadas">
+                        <span class="etiqueta-superior">Fotografías destacadas</span>
+                        <label for="input-fotos-destacadas" class="boton-subir-destacadas">
+                            <span>+</span>
+                        </label>
+                        <input type="file" id="input-fotos-destacadas" name="fotosDestacadas" accept="image/*" multiple hidden>
+                        <p class="destacadas-titulo">¡Comparte tus mejores momentos!</p>
+                        <p class="ayuda-pequena">Añade fotografías de tu agrupación que quieras destacar en tu perfil, fuera 
+                            de tu portafolio.</p>
+                    </aside>
+
+                    <div class="columna-secciones-edicion">
+                        <section class="bloque-edicion">
+                            <h2>Descripción</h2>
+                            <h3>¡Cuéntanos sobre tu agrupación!</h3>
+                            <p class="descripcion-bloque">Añade una descripción para que la comunidad conozca quiénes son y qué hacen.</p>
+                            <textarea name="descripcionGrupo" rows="5" placeholder="Escribe aquí..."></textarea>
+                        </section>
+
+                        <section class="bloque-edicion">
+                            <h2>Integrantes</h2>
+                            <h3>¡Presenta a tu equipo!</h3>
+                            <p class="descripcion-bloque">
+                                Añade a los integrantes de tu agrupación y comparte un poco sobre cada uno de ellos.
+                            </p>
+
+                            <div class="tarjeta-form-integrante">
+                                <label for="input-foto-integrante-1" class="boton-subir-foto-integrante">
+                                    <span>+</span>
+                                </label>
+                                <input type="file" id="input-foto-integrante-1" name="fotoIntegrante1" accept="image/*" hidden>
+
+                                <div class="campos-integrante">
+                                    <div class="campo-edicion">
+                                        <label for="nombre-integrante-1">Nombre del integrante</label>
+                                        <input type="text" id="nombre-integrante-1" name="nombreIntegrante1" 
+                                        placeholder="Puedes añadir tu nombre artístico si utilizas uno.">
+                                    </div>
+
+                                    <div class="campo-edicion">
+                                        <label for="edad-integrante-1">Edad (opcional)</label>
+                                        <input type="number" id="edad-integrante-1" name="edadIntegrante1" min="1" placeholder="Ej. 20">
+                                    </div>
+
+                                    <div class="campo-edicion">
+                                        <label for="presentacion-integrante-1">Presentación</label>
+                                        <textarea id="presentacion-integrante-1" name="presentacionIntegrante1" rows="3" 
+                                        placeholder="¡Preséntate a la comunidad! Cuéntanos un poco sobre ti y tu experiencia en el baile."></textarea>
+                                    </div>
+
+                                    <div class="campo-edicion">
+                                        <label for="rol-integrante-1">Rol dentro de la agrupación</label>
+                                        <input type="text" id="rol-integrante-1" name="rolIntegrante1" placeholder="Ej. Líder, Fundador">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="acciones-integrante">
+                                <button type="button" class="boton-eliminar">Eliminar</button>
+                            </div>
+
+                            <div class="tarjeta-agregar-integrante">
+                                <span class="icono-agregar-integrante">+</span>
+                                <span>Añade un integrante más</span>
+                            </div>
+                        </section>
+
+                        <section class="bloque-edicion">
+                            <h2>Contacto</h2>
+                            <h3>¡Conectemos!</h3>
+                            <p class="descripcion-bloque">Comparte tus redes sociales y medios de contacto para que la comunidad 
+                                pueda encontrarte.</p>
+
+                            <div class="campos-contacto-grid">
+                                <label for="contacto-whatsapp">WhatsApp:</label>
+                                <input type="tel" id="contacto-whatsapp" name="whatsapp" placeholder="+591 73022111">
+
+                                <label for="contacto-instagram">Instagram:</label>
+                                <input type="text" id="contacto-instagram" name="instagram" placeholder="Ingresa la URL">
+
+                                <label for="contacto-tiktok">TikTok:</label>
+                                <input type="text" id="contacto-tiktok" name="tiktok" placeholder="Ingresa la URL">
+
+                                <label for="contacto-youtube">YouTube:</label>
+                                <input type="text" id="contacto-youtube" name="youtube" placeholder="Ingresa la URL">
+
+                                <label for="contacto-facebook">Facebook:</label>
+                                <input type="text" id="contacto-facebook" name="facebook" placeholder="Ingresa la URL">
+
+                                <label for="contacto-correo">Correo electrónico:</label>
+                                <input type="email" id="contacto-correo" name="correo" placeholder="Ingresa tu correo electrónico">
+
+                                <label for="contacto-otros">Otros:</label>
+                                <input type="text" id="contacto-otros" name="otros" placeholder="Ej. TELEGRAM - +591 73022111">
+                            </div>
+
+                            <p class="ayuda-pequena">No hace falta llenar todos los campos, solo los que consideres necesarios.</p>
+                        </section>
+                    </div>
+                </div>
+
+                <div class="barra-acciones-inferior">
+                    <button type="submit" class="boton-guardar">Guardar cambios</button>
+                    <a href="12-perfil-vacio.html" class="boton-cancelar">Cancelar</a>
+                </div>
+            </div>
+        </form>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +226,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

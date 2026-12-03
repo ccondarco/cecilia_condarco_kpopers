@@ -3,7 +3,7 @@
 .perfil-artista {
     padding: var(--s24) 5%;
     max-width: var(--content-width);
-    margin: var(--s48) auto;
+    margin: var(--s48) auto var(--s8);
 }
 
 .perfil-intro {
@@ -19,6 +19,7 @@
     height: var(--s120);
 
     flex-shrink: 0;
+    overflow: hidden;
 
     background-color: var(--background-pink);
     border-radius: 50%;
@@ -83,7 +84,7 @@
     grid-template-columns: var(--s280) 1fr;
     gap: var(--s32);
 
-    padding: var(--s32) 0;
+    padding: var(--s8) 0 var(--s32);
 }
 
 .galeria {
@@ -119,13 +120,14 @@
 }
 
 .perfil-informacion h2 {
+    display: inline-block;
     font-size: var(--font-body-L);
     font-weight: 500;
 
     padding-bottom: var(--s8);
     margin-bottom: var(--s16);
 
-    border-bottom: 1px solid var(--border-blue);
+    border-bottom: 2px solid var(--border-blue);
 }
 
 .descripcion {
@@ -149,9 +151,11 @@
 .integrantes {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
 }
 
 .integrante-card {
+    width: 100%;
     display: flex;
     align-items: center;
     gap: var(--s24);
@@ -159,7 +163,7 @@
     padding: var(--s24);
     margin-bottom: var(--s16);
 
-    border: 1px solid #AAB1B5;
+    border: 1px solid var(--border-blue);
     border-radius: var(--s24);
 }
 
@@ -168,9 +172,16 @@
     height: var(--s112);
 
     flex-shrink: 0;
+    overflow: hidden;
 
     background-color: var(--background-pink);
     border-radius: 50%;
+}
+
+.foto-perfil-grupo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .integrante-info {
@@ -199,6 +210,9 @@
     margin-top: var(--s8);
 }
 
+.contacto h2 {
+    display: inline-block;
+}
 .contacto-lista {
     display: flex;
     flex-direction: column;
@@ -255,6 +269,7 @@
 
     .perfil-tabs {
         gap: var(--s8);
+        flex-wrap: wrap;
     }
 
     .perfil-tabs a {
@@ -274,7 +289,7 @@
 
     .foto-principal {
         width: 100%;
-        height: 280px;
+        height: var(--s280);
     }
 
     .fotos-secundarias {

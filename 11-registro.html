@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>La Escena K | Registro </title>
+    <title>La Escena K | Registro</title>
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
-    <link rel="stylesheet" href="assets/css/05-style-eventos.css">
+    <link rel="stylesheet" href="assets/css/11-style-registro.css">
 </head>
 <body>
 
@@ -15,25 +15,73 @@
         <div class="logo">
             <div class="logo-circulo"></div>
         </div>
+        <button type="button" class="menu-hamburguesa">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
         <nav class="main-navigation">
             <ul>
                 <li><a href="01-index.html">Inicio</a></li>
                 <li><a href="02-menu-artistas.html">Explorar Artistas</a></li>
-                <li><a href="05-eventos.html" class="activo">Eventos y Convocatorias</a></li>
-                <li><a href="10-login.html">Iniciar Sesión / Registrarse</a></li>
+                <li><a href="05-eventos.html">Eventos y Convocatorias</a></li>
+                <li><a href="10-login.html" class="activo">Iniciar Sesión / Registrarse</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="pagina-eventos">
+    <main class="registro-pagina">
+        <section class="tarjeta-registro">
+            <h1 id="titulo-registro">¡Únete a la Escena K!</h1>
+            <p class="subtitulo-registro">Regístrate a ti o a tu agrupación de Kpop Cover Dance.</p>
 
-        <nav class="breadcrumb">
-            <a href="01-index.html">Inicio</a>
-            <span>›</span>
-            <span>Eventos y Convocatorias</span>
-        </nav>
+            <form class="formulario-registro" action="12-perfil-vacio.html" method="get">
+                <div class="campo-registro">
+                    <label for="tipo-cuenta">Tipo de cuenta</label>
+                    <select id="tipo-cuenta" name="tipoCuenta"> <!--required--> 
+                        <option value="" selected disabled>Seleccionar</option>
+                        <option value="agrupacion">Individual</option>
+                        <option value="solista">Grupal</option>
+                    </select>
+                </div>
 
+                <div class="campo-registro">
+                    <label for="nombre-artista">Nombre de la agrupación o nombre artístico</label>
+                    <input type="text" id="nombre-artista" name="nombreArtista" placeholder="Ej. GWIYOMI QUEENS"> <!--required--> 
+                </div>
 
+                <div class="campo-registro">
+                    <label for="correo-registro">Correo electrónico</label>
+                    <input type="email" id="correo-registro" name="correo" placeholder="nombredeagrupación@gmail.com"> <!--required--> 
+                    <span class="ayuda-campo">Este correo será utilizado por todos los integrantes para iniciar sesión.</span>
+                </div>
+
+                <div class="campo-registro">
+                    <label for="telefono-registro">Número de teléfono de referencia</label>
+                    <input type="tel" id="telefono-registro" name="telefono" placeholder="+591 73022111"> <!--required--> 
+                    <span class="ayuda-campo">El número de referencia será utilizado para cuando seas contactado luego de postular 
+                        a alguna presentación.</span>
+                </div>
+
+                <div class="campo-registro">
+                    <label for="contrasena-registro">Contraseña</label>
+                    <input type="password" id="contrasena-registro" name="contrasena" placeholder="Crea una contraseña"> <!--required--> 
+                </div>
+
+                <div class="campo-registro">
+                    <label for="confirmar-contrasena">Confirmar contraseña</label>
+                    <input type="password" id="confirmar-contrasena" name="confirmarContrasena" placeholder="Repite tu contraseña"> <!--required-->
+                    <span class="ayuda-campo">Al crear tu cuenta, aceptas nuestros Términos y Condiciones y nuestra Política 
+                        de Privacidad.</span>
+                </div>
+
+                <button type="submit" class="boton-registro-principal">Crear cuenta</button>
+            </form>
+
+            <p class="pie-registro">
+                ¿Ya tienes una cuenta? <a href="10-login.html">Inicia sesión.</a>
+            </p>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -51,6 +99,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-
+    <script src="assets/js/menu.js"></script>
 </body>
 </html>

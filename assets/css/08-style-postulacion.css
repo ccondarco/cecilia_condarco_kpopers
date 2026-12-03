@@ -1,0 +1,215 @@
+/* ------- STYLE POSTULACIÓN A EVENTO ------- */
+
+.postulacion-pagina {
+    padding: var(--s24) 5%;
+    max-width: var(--content-width);
+    margin: var(--s48) auto;
+}
+
+.postulacion-intro {
+    margin-bottom: var(--s32);
+}
+
+.postulacion-intro h1 {
+    display: inline-block;
+    border-top: 2px solid var(--text-dark);
+    padding-top: var(--s16);
+    font-size: var(--font-title-L);
+    font-weight: 600;
+    margin-bottom: var(--s8);
+}
+
+.postulacion-intro p {
+    font-size: var(--font-body-L);
+}
+
+.formulario-postulacion {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--s40);
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s32);
+    background-color: var(--background-white);
+}
+
+.seccion-formulario {
+    border: none;
+    margin-bottom: var(--s24);
+}
+
+.seccion-formulario legend {
+    width: 100%;
+    font-size: var(--font-body-M);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: var(--s16);
+}
+
+.dato-recuperado {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s4);
+
+    padding: var(--s16) var(--s24);
+    margin-bottom: var(--s16);
+    background-color: var(--primary-40);
+    color: var(--text-white);
+    border-radius: var(--s16);
+}
+
+.dato-recuperado-etiqueta {
+    font-size: var(--font-caption-M);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.dato-recuperado-valor {
+    font-size: var(--font-body-M);
+    font-weight: 600;
+}
+
+.nota-pequena {
+    font-size: var(--font-caption-M);
+    color: var(--text-grey);
+    margin-top: var(--s8);
+}
+
+.descripcion-seccion {
+    font-size: var(--font-body-M);
+    margin-bottom: var(--s16);
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+    margin-bottom: var(--s16);
+}
+
+.campo-formulario label {
+    font-size: var(--font-body-M);
+    font-weight: 500;
+}
+
+.campo-formulario input, .campo-formulario select {
+    width: 100%;
+    padding: var(--s16);
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    color: var(--text-dark);
+    background-color: var(--background-white);
+
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s16);
+}
+
+.zona-archivo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--s8);
+
+    padding: var(--s32) var(--s24);
+    border: 1px dashed var(--border-blue);
+    border-radius: var(--s24);
+}
+
+.icono-audio {
+    display: flex;
+    align-items: center;
+    gap: var(--s4);
+    height: var(--s24);
+    margin-bottom: var(--s4);
+}
+
+.icono-audio span {
+    width: 3px;
+    border-radius: 4px;
+    background-color: var(--text-dark);
+}
+
+.icono-audio span:nth-child(1) { height: 10px; }
+.icono-audio span:nth-child(2) { height: 24px; }
+.icono-audio span:nth-child(3) { height: 16px; }
+.icono-audio span:nth-child(4) { height: 20px; }
+.icono-audio span:nth-child(5) { height: 10px; }
+
+.zona-titulo {
+    font-size: var(--font-body-M);
+    font-weight: 600;
+}
+
+.zona-subtitulo {
+    font-size: var(--font-caption-L);
+    margin-bottom: var(--s8);
+}
+
+.boton-seleccionar-archivo {
+    display: inline-block;
+    padding: var(--s8) var(--s24);
+
+    background-color: var(--background-white);
+    color: var(--text-dark);
+    font-size: var(--font-caption-L);
+    font-weight: 500;
+
+    border: 1px solid var(--border-blue);
+    border-radius: var(--s24);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-seleccionar-archivo:hover {
+    background-color: var(--primary-10);
+}
+
+.zona-limite {
+    font-size: var(--font-caption-M);
+    color: var(--text-grey);
+    margin-top: var(--s4);
+}
+
+.boton-enviar-postulacion {
+    display: block;
+    width: 100%;
+    padding: var(--s16);
+    margin-top: var(--s8);
+
+    background-color: var(--background-dark-blue);
+    color: var(--text-white);
+
+    border: none;
+    border-radius: var(--s16);
+
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-enviar-postulacion:hover {
+    background-color: var(--background-blue);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .postulacion-pagina {
+        width: 100%;
+        margin: 0 auto;
+        padding: var(--s24);
+    }
+
+    .postulacion-intro h1 {
+        font-size: var(--font-title-S);
+    }
+
+    .formulario-postulacion {
+        padding: var(--s24);
+        border-radius: var(--s24);
+    }
+}
