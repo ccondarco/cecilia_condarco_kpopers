@@ -1,0 +1,67 @@
+{
+  "artistas": [
+    {
+      "id": "",
+      "nombre": "",
+      "ciudad": "",
+      "integrantesCantidad": null,
+      "esSolista": false,
+      "anioFormacion": null,
+      "estilos": [],
+      "descripcion": "",
+      "fotoPerfil": "",
+      "fotosDestacadas": [],
+      "contacto": {
+        "whatsapp": "",
+        "instagram": "",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": "",
+        "x": "",
+        "correo": "",
+        "otros": ""        
+      },
+      "integrantes": [
+        {
+          "nombre": "",
+          "edad": null,
+          "rol": "",
+          "presentacion": "",
+          "foto": ""
+        }
+      ],
+      "portafolio": {
+        "descripcion": "",
+        "tituloFotos": "Mis fotos",
+        "tituloVideos": "Mis videos",
+        "fotografias": [
+          {
+            "id": "",
+            "ruta": "",
+            "descripcion": ""
+          }
+        ],
+        "videos": [
+          {
+            "id": "",
+            "ruta": "",
+            "descripcion": ""
+          }
+        ]
+      },
+      "pistasAudio": [
+        {
+          "id": "",
+          "archivo": "",
+          "formato": "",
+          "duracion": "",
+          "tamano": "",
+          "presentacion": "",
+          "tipoPresentacion": "",
+          "canciones": [],
+          "eventoId": ""
+        }
+      ]
+    }
+  ]
+}

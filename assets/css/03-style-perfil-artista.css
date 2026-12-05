@@ -21,7 +21,6 @@
     flex-shrink: 0;
     overflow: hidden;
 
-    background-color: var(--background-pink);
     border-radius: 50%;
 }
 
@@ -49,10 +48,11 @@
 .etiquetas span {
     padding: var(--s4) var(--s16);
 
-    border: 1px solid var(--border-blue);
+    background-color: var(--primary-70);    
     border-radius: var(--s24);
 
     font-size: var(--font-body-M);
+    color: var(--text-white);
 }
 
 .perfil-tabs {
@@ -61,22 +61,27 @@
     gap: var(--s32);
 
     width: 100%;
-    padding: var(--s8);
 
-    background-color: var(--background-blue);
+    background-color: var(--primary-70);
     color: var(--text-white);
 }
 
 .perfil-tabs a {
-    padding: var(--s8) var(--s16);
+    padding: var(--s16) var(--s16);
     font-size: var(--font-body-M);
     opacity: 0.8;
     transition: 0.3s;
+
+    opacity: 1;
+    color: var(--text-white);
+    font-weight: 600;
+    border-bottom: none;
+    height: 100%;
 }
 
 .perfil-tabs a:hover, .perfil-tabs .tab-activa {
     opacity: 1;
-    border-bottom: 2px solid var(--background-pink);
+    background-color: var(--primary-60);
 }
 
 .perfil-contenido {
@@ -97,7 +102,10 @@
     width: 100%;
     height: var(--s280);
 
-    background-color: var(--background-pink);
+    border-radius: var(--s16);
+}
+
+.foto-principal img {
     border-radius: var(--s16);
 }
 
@@ -109,8 +117,13 @@
 
 .fotos-secundarias div {
     aspect-ratio: 1 / 1;
-    background-color: var(--background-pink);
     border-radius: 10px;
+}
+
+.fotos-secundarias img {
+    width: 100%;
+    height: 100%;
+    border-radius: var(--s24);
 }
 
 .perfil-informacion {
@@ -127,7 +140,7 @@
     padding-bottom: var(--s8);
     margin-bottom: var(--s16);
 
-    border-bottom: 2px solid var(--border-blue);
+    border-bottom: 2px solid var(--text-dark);
 }
 
 .descripcion {
@@ -163,7 +176,7 @@
     padding: var(--s24);
     margin-bottom: var(--s16);
 
-    border: 1px solid var(--border-blue);
+    border: 0.5px solid var(--primary-60);
     border-radius: var(--s24);
 }
 
@@ -174,7 +187,6 @@
     flex-shrink: 0;
     overflow: hidden;
 
-    background-color: var(--background-pink);
     border-radius: 50%;
 }
 

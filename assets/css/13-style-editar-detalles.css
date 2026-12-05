@@ -51,9 +51,9 @@
     justify-content: center;
     align-items: center;
 
-    border: 2px dashed var(--background-pink);
+    border: 2px dashed var(--primary-80);
     border-radius: 50%;
-    color: var(--background-pink);
+    color: var(--primary-80);
     font-size: var(--font-title-XL);
     font-weight: 300;
     cursor: pointer;
@@ -66,9 +66,9 @@
     justify-content: center;
     align-items: center;
 
-    border: 2px dashed var(--background-pink);
+    border: 2px dashed var(--primary-80);
     border-radius: var(--s24);
-    color: var(--background-pink);
+    color: var(--primary-80);
     font-size: 56px;
     font-weight: 300;
     cursor: pointer;
@@ -111,7 +111,7 @@
     color: var(--text-dark);
     background-color: var(--background-white);
 
-    border: 1px solid var(--border-blue);
+    border: 0.5px solid var(--primary-60);
     border-radius: var(--s16);
 }
 
@@ -130,7 +130,7 @@
     padding: var(--s8) var(--s16);
     background-color: var(--background-white);
     color: var(--text-dark);
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-70);
     border-radius: var(--s24);
     font-family: var(--font-principal);
     font-size: var(--font-caption-L);
@@ -139,8 +139,7 @@
 }
 
 .pildoras-estilo button:hover {
-    background-color: var(--background-pink);
-    border-color: var(--background-pink);
+    background-color: var(--primary-60);
     color: var(--text-white);
 }
 
@@ -149,21 +148,27 @@
     justify-content: center;
     gap: var(--s32);
     width: 100%;
-    padding: var(--s8);
-    background-color: var(--background-blue);
+    
+    background-color: var(--primary-70);
     color: var(--text-white);
 }
 
 .perfil-tabs a {
-    padding: var(--s8) var(--s16);
+    padding: var(--s16) var(--s16);
     font-size: var(--font-body-M);
-    opacity: 0.85;
+    opacity: 0.8;
     transition: 0.3s;
+
+    opacity: 1;
+    color: var(--text-white);
+    font-weight: 600;
+    border-bottom: none;
+    height: 100%;
 }
 
 .perfil-tabs a:hover, .perfil-tabs .tab-activa {
     opacity: 1;
-    border-bottom: 2px solid var(--background-pink);
+    background-color: var(--primary-60);
 }
 
 .cuerpo-edicion-detalles {
@@ -186,7 +191,7 @@
     font-weight: 600;
     padding-bottom: var(--s8);
     margin-bottom: var(--s16);
-    border-bottom: 2px solid var(--background-dark-blue);
+    border-bottom: 2px solid var(--text-dark);
 }
 
 .bloque-edicion h3 {
@@ -209,7 +214,7 @@
     align-items: flex-start;
     gap: var(--s24);
     padding: var(--s24);
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-60);
     border-radius: var(--s48);
 }
 
@@ -223,9 +228,9 @@
     justify-content: center;
     align-items: center;
 
-    border: 2px dashed var(--background-pink);
+    border: 2px dashed var(--primary-80);
     border-radius: 50%;
-    color: var(--background-pink);
+    color: var(--primary-80);
     font-size: var(--font-title-XL);
     font-weight: 300;
     cursor: pointer;
@@ -247,7 +252,7 @@
 
 .boton-eliminar {
     padding: var(--s8) var(--s24);
-    background-color: var(--background-blue);
+    background-color: var(--primary-70);
     color: var(--text-white);
     border: none;
     border-radius: var(--s8);
@@ -258,7 +263,7 @@
 }
 
 .boton-eliminar:hover {
-    background-color: var(--background-dark-blue);
+    background-color: var(--primary-60);
 }
 
 .tarjeta-agregar-integrante {
@@ -269,15 +274,23 @@
     gap: var(--s8);
 
     padding: var(--s32) var(--s24);
-    border: 1px solid var(--border-blue);
-    border-radius: 48px;
+    border: 1px solid var(--primary-60);
+    border-radius: var(--s48);
     font-size: var(--font-caption-L);
 }
 
 .icono-agregar-integrante {
-    font-size: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: var(--s48);
     line-height: 1;
-    color: var(--background-pink);
+    color: var(--primary-80);
+    border: 2px dashed var(--primary-60);
+    width: var(--s104);
+    height: var(--s104);
+    border-radius: var(--s24);
 }
 
 .campos-contacto-grid {
@@ -299,12 +312,12 @@
     gap: var(--s24);
     margin-top: var(--s48);
     padding-top: var(--s24);
-    border-top: 1px solid var(--border-blue);
+    border-top: 1px solid var(--primary-70);
 }
 
 .boton-guardar {
     padding: var(--s16) var(--s24);
-    background-color: var(--background-dark-blue);
+    background-color: var(--primary-70);
     color: var(--text-white);
     border: none;
     border-radius: var(--s16);
@@ -316,7 +329,7 @@
 }
 
 .boton-guardar:hover {
-    background-color: var(--background-blue);
+    background-color: var(--primary-60);
 }
 
 .boton-cancelar {
@@ -327,7 +340,7 @@
     padding: var(--s16) var(--s24);
     background-color: var(--background-white);
     color: var(--text-dark);
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-60);
     border-radius: var(--s16);
     font-size: var(--font-body-M);
     font-weight: 500;
@@ -335,7 +348,8 @@
 }
 
 .boton-cancelar:hover {
-    background-color: var(--primary-10);
+    background-color: var(--primary-60);
+    color: var(--text-white);
 }
 
 /* CELULAR */

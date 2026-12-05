@@ -1,0 +1,24 @@
+{
+  "postulaciones": [
+    {
+      "id": "",
+      "artistaId": "",
+      "modalidad": "",
+      "eventoId": "",
+      "nombreEvento": "",
+      "fechaPostulacion": "",
+      "presentacion": {
+        "nombre": "",
+        "canciones": [],
+        "tipo": "",
+        "duracionAproximada": ""
+      },
+      "pistaAudio": {
+        "id": "",
+        "archivo": ""
+      },
+      "informacionAdicional": "",
+      "estado": ""
+    }
+  ]
+}

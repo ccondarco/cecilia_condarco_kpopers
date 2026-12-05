@@ -27,7 +27,7 @@
     max-width: 900px;
     margin: 0 auto;
     padding: var(--s40);
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-60);
     border-radius: var(--s32);
     background-color: var(--background-white);
 }
@@ -41,7 +41,6 @@
     width: 100%;
     font-size: var(--font-body-M);
     font-weight: 700;
-    text-transform: uppercase;
     margin-bottom: var(--s16);
 }
 
@@ -52,7 +51,7 @@
 
     padding: var(--s16) var(--s24);
     margin-bottom: var(--s16);
-    background-color: var(--primary-40);
+    background-color: var(--primary-70);
     color: var(--text-white);
     border-radius: var(--s16);
 }
@@ -100,7 +99,7 @@
     color: var(--text-dark);
     background-color: var(--background-white);
 
-    border: 1px solid var(--border-blue);
+    border: 0.5px solid var(--primary-60);
     border-radius: var(--s16);
 }
 
@@ -112,7 +111,7 @@
     gap: var(--s8);
 
     padding: var(--s32) var(--s24);
-    border: 1px dashed var(--border-blue);
+    border: 1px dashed var(--primary-60);
     border-radius: var(--s24);
 }
 
@@ -155,14 +154,15 @@
     font-size: var(--font-caption-L);
     font-weight: 500;
 
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-60);
     border-radius: var(--s24);
     cursor: pointer;
     transition: 0.3s;
 }
 
 .boton-seleccionar-archivo:hover {
-    background-color: var(--primary-10);
+    background-color: var(--primary-60);
+    color: var(--text-white);
 }
 
 .zona-limite {
@@ -177,7 +177,7 @@
     padding: var(--s16);
     margin-top: var(--s8);
 
-    background-color: var(--background-dark-blue);
+    background-color: var(--primary-60);
     color: var(--text-white);
 
     border: none;
@@ -192,7 +192,7 @@
 }
 
 .boton-enviar-postulacion:hover {
-    background-color: var(--background-blue);
+    background-color: var(--primary-70);
 }
 
 /* CELULAR */

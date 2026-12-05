@@ -3,7 +3,7 @@
 .perfil-portafolio {
     padding: var(--s24) 5%;
     max-width: var(--content-width);
-    margin: var(--s48) auto;
+    margin: var(--s48) auto var(--s8);
 }
 
 .perfil-intro {
@@ -21,7 +21,6 @@
     flex-shrink: 0;
     overflow: hidden;
 
-    background-color: var(--background-pink);
     border-radius: 50%;
 }
 
@@ -56,10 +55,11 @@
 .etiquetas span {
     padding: var(--s4) var(--s16);
 
-    border: 1px solid var(--border-blue);
+    background-color: var(--primary-70);    
     border-radius: var(--s24);
 
     font-size: var(--font-body-M);
+    color: var(--text-white);
 }
 
 .perfil-tabs {
@@ -68,22 +68,27 @@
     gap: var(--s32);
 
     width: 100%;
-    padding: var(--s8);
 
-    background-color: var(--background-blue);
+    background-color: var(--primary-70);
     color: var(--text-white);
 }
 
 .perfil-tabs a {
-    padding: var(--s8) var(--s16);
+    padding: var(--s16) var(--s16);
     font-size: var(--font-body-M);
     opacity: 0.8;
     transition: 0.3s;
+
+    opacity: 1;
+    color: var(--text-white);
+    font-weight: 600;
+    border-bottom: none;
+    height: 100%;
 }
 
 .perfil-tabs a:hover, .perfil-tabs .tab-activa {
     opacity: 1;
-    border-bottom: 2px solid var(--background-pink);
+    background-color: var(--primary-60);
 }
 
 .descripcion-portafolio {
@@ -92,16 +97,19 @@
 }
 
 .seccion-galeria {
+    display: flex;
+    flex-direction: column;
     margin-bottom: var(--s48);
 }
 
 .titulo-galeria {
+    align-self: flex-start;
     display: inline-block;
 
     margin-bottom: var(--s24);
     padding-bottom: var(--s8);
 
-    border-bottom: 2px solid var(--background-blue);
+    border-bottom: 1px solid var(--text-dark);
 
     font-size: var(--font-body-L);
     font-weight: 600;
@@ -119,7 +127,6 @@
 
     overflow: hidden;
 
-    background-color: var(--background-pink);
     border-radius: var(--s16);
 }
 
@@ -147,7 +154,6 @@
 
     overflow: hidden;
 
-    background-color: var(--background-pink);
     border-radius: var(--s16);
 }
 
@@ -160,13 +166,16 @@
 }
 
 .boton-ver-mas {
-    display: block;
-    width: 100%;
+    /*display: block;
+    width: 100%;*/
+
+    align-self: flex-end; /* Lo pega al lado derecho */
+    width: fit-content;
 
     margin-top: var(--s16);
     padding: var(--s16);
 
-    background-color: var(--background-blue);
+    background-color: var(--primary-60);
     color: var(--text-white);
 
     border: none;
@@ -180,7 +189,7 @@
 }
 
 .boton-ver-mas:hover {
-    background-color: var(--background-dark-blue);
+    background-color: var(--primary-70);
 }
 
 /* CELULAR */

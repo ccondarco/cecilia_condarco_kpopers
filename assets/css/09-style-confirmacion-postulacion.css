@@ -8,7 +8,7 @@
 
 .tarjeta-confirmacion {
     padding: var(--s40);
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-60);
     border-radius: var(--s32);
     background-color: var(--background-white);
 }
@@ -62,7 +62,7 @@
 .bloque-azul-resumen {
     padding: var(--s24);
     margin-bottom: var(--s24);
-    background-color: var(--primary-40);
+    background-color: var(--primary-70);
     color: var(--text-white);
     border-radius: var(--s24);
 }
@@ -99,7 +99,7 @@
 }
 
 .boton-secundario-claro:hover {
-    background-color: var(--background-dark-blue);
+    background-color: var(--primary-60);
     color: var(--text-white);
 }
 
@@ -133,7 +133,7 @@
 .insignia-estado {
     display: inline-block;
     padding: var(--s8) var(--s24);
-    background-color: var(--background-pink);
+    background-color: var(--primary-70);
     color: var(--text-white);
     font-size: var(--font-caption-L);
     font-weight: 500;
@@ -159,7 +159,7 @@
     width: 100%;
     padding: var(--s16);
 
-    background-color: var(--background-dark-blue);
+    background-color: var(--primary-60);
     color: var(--text-white);
     font-size: var(--font-body-M);
     font-weight: 500;
@@ -168,7 +168,7 @@
 }
 
 .boton-hecho:hover {
-    background-color: var(--background-blue);
+    background-color: var(--primary-70);
 }
 
 /* CELULAR */

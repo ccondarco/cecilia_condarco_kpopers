@@ -1,0 +1,56 @@
+{
+  "eventos": [
+    {
+      "id": "",
+      "titulo": "",
+      "subtitulo": "",
+      "imagenBanner": "",
+      "fecha": "",
+      "hora": "",
+      "lugar": {
+        "recinto": "",
+        "direccion": "",
+        "ciudad": ""
+      },
+      "precioEntrada": "",
+      "descripcion": "",
+      "organizador": {
+        "nombre": "",
+        "descripcion": "",
+        "whatsapp": "",
+        "grupoWhatsapp": "",
+        "facebook": "",
+        "tiktok": "",
+        "instagram": "",
+        "x": "",
+        "youtube": "",
+        "correo": "",
+        "otros": ""
+      },
+      "convocatoria": {
+        "id": "",
+        "abierta": false,
+        "descripcion": "",
+        "categoriasParticipacion": [
+          {
+            "nombre": "",
+            "descripcion": ""
+          }
+        ],
+        "requisitos": [],
+        "requisitosAudio": {
+          "formato": "",
+          "calidadRecomendada": "",
+          "tamanoMaximo": "",
+          "duracionMaxima": "",
+          "notasImportantes": []
+        },
+        "materialSolicitado": "",
+        "fechasImportantes": {
+          "cierreInscripciones": "",
+          "fechaPresentacion": ""
+        }
+      }
+    }
+  ]
+}

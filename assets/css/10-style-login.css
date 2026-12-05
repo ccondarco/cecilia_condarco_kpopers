@@ -5,7 +5,7 @@
     justify-content: center;
     align-items: center;
     padding: var(--s48) 5%;
-    background-color: var(--background-blue);
+    background-color: var(--primary-70);
 }
 
 .tarjeta-acceso {
@@ -14,7 +14,7 @@
     padding: var(--s40);
     border: 1px solid var(--text-white);
     border-radius: var(--s32);
-    background-color: var(--background-blue);
+    background-color: var(--primary-70);
     color: var(--text-white);
 }
 
@@ -94,7 +94,7 @@
 }
 
 .boton-acceso-principal:hover {
-    background-color: var(--background-dark-blue);
+    background-color: var(--primary-60);
     color: var(--text-white);
 }
 

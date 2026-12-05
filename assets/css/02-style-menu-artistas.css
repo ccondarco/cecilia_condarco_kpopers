@@ -81,7 +81,7 @@
     padding: var(--s24);
     margin-bottom: var(--s16);
 
-    border: 2px solid var(--border-blue);
+    border: 1px solid var(--primary-70);
     border-radius: var(--s24);
 }
 
@@ -89,9 +89,13 @@
     width: var(--s136);
     height: var(--s136);
     flex-shrink: 0;
+    border-radius: 50%;
+}
 
-    background-color: var(--background-pink);
-    border-radius: 14px;
+.artista-imagen img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
 }
 
 .artista-informacion {
@@ -122,7 +126,7 @@
 .etiquetas span {
     padding: var(--s8) var(--s16);
 
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-70);
     border-radius: 24px;
 
     font-size: 14px;
@@ -141,7 +145,7 @@
 }
 
 .ver-perfil:hover {
-    color: var(--background-blue);
+    color: var(--primary-60);
 }
 
 .ver-perfil span {
@@ -159,7 +163,7 @@
     padding: var(--s8) var(--s16);
 
     background-color: var(--background-white);
-    border: 1px solid var(--border-blue);
+    border: 1px solid var(--primary-70);
     border-radius: var(--s24);
 
     font-family: var(--font-principal);
@@ -170,8 +174,8 @@
 }
 
 .filtros button:hover, .filtros .filtro-activo {
-    background-color: var(--background-pink);
-    border-color: var(--background-pink);
+    background-color: var(--primary-70);
+    color: var(--text-white);
 }
 
 .paginacion {
@@ -190,7 +194,7 @@
 }
 
 .paginacion a:hover {
-    color: var(--background-blue);
+    color: var(--primary-60);
 }
 
 /* CELULAR */
