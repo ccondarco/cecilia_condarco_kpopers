@@ -8,12 +8,15 @@
 
     <link rel="stylesheet" href="assets/css/00-style-global.css">
     <link rel="stylesheet" href="assets/css/02-style-menu-artistas.css">
+    <script src="assets/js/02-menu-artistas.js" defer></script>
 </head>
 <body>
 
     <header class="site-header">
         <div class="logo">
-            <div class="logo-circulo"></div>
+            <div class="logo-circulo">
+                <img src="assets/images/logo-escena-k-blanco.png" alt="Logo La Escena K">
+            </div>
         </div>
         <button type="button" class="menu-hamburguesa">
             <span></span>
@@ -58,55 +61,7 @@
 
                 <h2>Artistas registrados</h2>
 
-                <article class="artista-card">
-                    <div class="artista-imagen">
-                        <img src="assets/images/foto-perfil-gwiyomiqueens.jpg" alt="Fotografía de perfil de GWIYOMI QUEENS">
-                    </div>
-                    <div class="artista-informacion">
-                        <h3>GWIYOMI QUEENS</h3>
-                        <p class="artista-datos">
-                            La Paz <span>·</span> 3 integrantes
-                        </p>
-                        <div class="etiquetas">
-                            <span>Girl Groups</span>
-                            <span>Boy Groups</span>
-                            <span>Co-ed Groups</span>
-                        </div>
-                    </div>
-                    <a href="03-perfil-artista.html" class="ver-perfil">Ver perfil <span>→</span></a>
-                </article>
-
-                <article class="artista-card">
-                    <div class="artista-imagen">
-                        <img src="assets/images/foto-perfil-nabidancecover.jpg" alt="Fotografía de perfil de NABI DANCE COVER">
-                    </div>
-                    <div class="artista-informacion">
-                        <h3>NABI</h3>
-                        <p class="artista-datos">
-                            La Paz <span>·</span> 5 integrantes
-                        </p>
-                        <div class="etiquetas">
-                            <span>Girl Groups</span>
-                            <span>Co-ed Groups</span>
-                        </div>
-                    </div><a href="03-perfil-artista.html" class="ver-perfil">Ver perfil <span>→</span></a>
-                </article>
-
-                <article class="artista-card">
-                    <div class="artista-imagen">
-                        <img src="assets/images/foto-perfil-mariajose.jpg" alt="Fotografía de perfil de MARÍA JOSÉ">
-                    </div>
-                    <div class="artista-informacion">
-                        <h3>María-José</h3>
-                        <p class="artista-datos">
-                            Cochabamba <span>·</span> Solista
-                        </p>
-                        <div class="etiquetas">
-                            <span>Solo</span>
-                            <span>Girl Groups</span>
-                        </div>
-                    </div><a href="03-perfil-artista.html" class="ver-perfil">Ver perfil <span>→</span></a>
-                </article>
+                <div class="artistas-grid"></div>
 
                 <div class="paginacion">
                     <p>Página 1 de 2</p>
@@ -115,6 +70,7 @@
 
             </div>
 
+            
 
             <aside class="filtros">
                 <!-- aside es contenido complementario. En este caso, son los filtros del directorio. -->
@@ -142,6 +98,6 @@
             © 2026 La Escena K. Todos los derechos reservados | La Paz, Bolivia
         </p>
     </footer>
-    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/menu-movil.js"></script>
 </body>
 </html>

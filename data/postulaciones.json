@@ -1,0 +1,46 @@
+{
+  "postulaciones": [
+    {
+      "id": "post-army-experience",
+      "artistaId": "k-pulse",
+      "modalidad": "Dance Cover grupal",
+      "eventoId": "evt-army-experience",
+      "nombreEvento": "ARMY EXPERIENCE (BTS WORLD TOUR ARIRANG - LIVE VIEWING)",
+      "fechaPostulacion": "20 de octubre de 2026",
+      "presentacion": {
+        "nombre": "K-PULSE - ARIRANG Tour Medley",
+        "canciones": ["Hooligan", "Aliens", "FYA"],
+        "tipo": "Mashup / Medley",
+        "duracionAproximada": "4:32"
+      },
+      "pistaAudio": {
+        "id": "pista-1",
+        "archivo": "BTS_ARIRANG_Medley.mp3"
+      },
+      "informacionAdicional": "",
+      "estado": "En revisión",
+      "esPasado": false
+    },
+    {
+      "id": "post-halloween-minchan",
+      "artistaId": "k-pulse",
+      "modalidad": "Dance Cover grupal",
+      "eventoId": "evt-halloween-min-chan",
+      "nombreEvento": "HALLOWEEN MIN CHAN: THIS & THAT",
+      "fechaPostulacion": "17 de octubre de 2026",
+      "presentacion": {
+        "nombre": "K-PULSE - This & That remix presentation",
+        "canciones": ["This & That"],
+        "tipo": "Remix",
+        "duracionAproximada": "3:57"
+      },
+      "pistaAudio": {
+        "id": "pista-2",
+        "archivo": "this_that_remix.mp3"
+      },
+      "informacionAdicional": "",
+      "estado": "Rechazada",
+      "esPasado": true
+    }
+  ]
+}

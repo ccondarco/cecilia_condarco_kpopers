@@ -18,7 +18,8 @@
         "archivo": ""
       },
       "informacionAdicional": "",
-      "estado": ""
+      "estado": "",
+      "esPasado": false
     }
   ]
 }

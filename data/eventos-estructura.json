@@ -4,6 +4,7 @@
       "id": "",
       "titulo": "",
       "subtitulo": "",
+      "visibleEnEventos": false,
       "imagenBanner": "",
       "fecha": "",
       "hora": "",
@@ -13,7 +14,7 @@
         "ciudad": ""
       },
       "precioEntrada": "",
-      "descripcion": "",
+      "descripcionBreve": "",
       "organizador": {
         "nombre": "",
         "descripcion": "",
@@ -27,10 +28,12 @@
         "correo": "",
         "otros": ""
       },
+      "descripcion-detallada": "",
       "convocatoria": {
         "id": "",
         "abierta": false,
-        "descripcion": "",
+        "descripcionBreve": "",
+        "descripcionDetallada": "",
         "categoriasParticipacion": [
           {
             "nombre": "",

@@ -1,0 +1,577 @@
+{
+  "artistas": [
+    {
+      "id": "gwiyomi-queens",
+      "nombre": "GWIYOMI QUEENS",
+      "ciudad": "La Paz",
+      "integrantesCantidad": 3,
+      "esSolista": false,
+      "anioFormacion": 2019,
+      "estilos": ["Girl Groups", "Boy Groups", "Co-ed Groups"],
+      "descripcion": "♡ ¡BIENVENID@S A GWIYOMI QUEENS! ♡\n\nSomos Gwiyomi Queens, un grupo de K-Pop Cover Dance creado en 2019 en La Paz, Bolivia. Bailamos con el corazón, disfrutamos compartir nuestra pasión por el K-Pop y damos lo mejor de nosotras en cada presentación. ♡\n\n¡Nos encanta explorar diferentes estilos musicales y realizar covers de nuestros grupos favoritos!\n\n♡ ¿Qué contenido encontrarás con nosotras?\n\nDance Cover Videos\n#KpopInPublicChallenge\nTutoriales en YouTube (English & Español)\nOutfits K-Pop\nReactions\nFunny Videos\nMakeup Tutorials\nTips y mucho más...\n\n¡Gracias por apoyarnos y acompañarnos en esta aventura! ♡",
+      "fotoPerfil": "../assets/images/artistas/gwiyomi-queens/foto-perfil-gwiyomiqueens.jpg",
+      "fotosDestacadas": ["../assets/images/artistas/gwiyomi-queens/foto-grupal-gwiyomiqueens.jpg", "../assets/images/artistas/gwiyomi-queens/grupo-foto-1.jpg", "../assets/images/artistas/gwiyomi-queens/grupo-foto-2.jpg", "../assets/images/artistas/gwiyomi-queens/grupo-video-2.jpg"],
+      "contacto": {
+        "whatsapp": "+591 73578745",
+        "instagram": "https://www.instagram.com/gwiyomi_queens/",
+        "tiktok": "",
+        "youtube": "https://www.youtube.com/@gwiyomiqueens8291",
+        "facebook": "https://www.facebook.com/GWIYOMIPANDITAS/",
+        "x": "",
+        "correo": "gwiyomi.queens@gmail.com",
+        "otros": ""        
+      },
+      "integrantes": [
+        {
+          "nombre": "Saraí",
+          "edad": 27,
+          "rol": ["Líder de grupo", "Fundadora"],
+          "presentacion": "¡Holaaa! ♡ Soy Saraí, fundadora y líder de Gwiyomi Queens. Desde que comenzamos este proyecto en 2019, he disfrutado muchísimo compartir mi amor por el baile y el K-Pop con chicas que tienen la misma pasión que yo. Me encanta organizar nuestras actividades, aprender nuevas coreografías y ver cómo crecemos juntas. ¡Espero que sigan acompañándonos en esta aventura! ♡",
+          "foto": "../assets/images/artistas/gwiyomi-queens/foto-integrante-sarai.jpg"
+        },
+        {
+          "nombre": "Raeven",
+          "edad": 24,
+          "rol": ["Bailarina", "Coreógrafa"],
+          "presentacion": "¡Holiii! ♡ Soy Raeven y soy parte de Gwiyomi Queens. Me encanta bailar, aprender coreografías y cuidar cada detalle de nuestras presentaciones. Disfruto muchísimo los ensayos, aunque a veces tengamos que repetir un paso mil veces JAJAJA. Para mí, bailar es una forma de expresarme y transmitir emociones. ¡Espero que disfruten nuestros covers tanto como nosotras disfrutamos hacerlos!",
+          "foto": "../assets/images/artistas/gwiyomi-queens/foto-integrante-raeven.jpg"
+        },
+        {
+          "nombre": "Michelle",
+          "edad": 23,
+          "rol": ["Bailarina", "Creadora de contenido"],
+          "presentacion": "¡Holi holiii! ♡ Soy Michelle, integrante de Gwiyomi Queens. Me encanta bailar, grabar videos y compartir momentos divertidos con mis compañeras. También disfruto crear contenido relacionado con el K-Pop, desde pequeños detrás de cámaras hasta videos y challenges. Estoy muy feliz de formar parte de este grupo y poder compartir nuestra pasión con todos ustedes. ¡Mucho amor y gracias por apoyarnos! ♡",
+          "foto": "../assets/images/artistas/gwiyomi-queens/foto-integrante-michelle.jpg"
+        }
+      ],
+      "portafolio": {
+        "descripcion": "",
+        "tituloFotos": "Mis fotos",
+        "tituloVideos": "Mis videos",
+        "fotografias": [
+          {
+            "id": "grupo-foto-1",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-1.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "grupo-foto-2",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-2.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "grupo-foto-3",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-3.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "grupo-foto-4",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-4.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "grupo-foto-5",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-5.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "grupo-foto-6",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-6.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "grupo-foto-7",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-7.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "grupo-foto-8",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/grupo-foto-8.jpg",
+            "descripcion": ""
+          }
+        ],
+        "videos": [
+          {
+            "id": "vid-1",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/cover-1.mp4",
+            "descripcion": "Dance Cover de Gwiyomi Queens"
+          },
+          {
+            "id": "vid-2",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/cover-2.mp4",
+            "descripcion": "Presentación en vivo"
+          },
+          {
+            "id": "vid-3",
+            "ruta": "../assets/images/artistas/gwiyomi-queens/cover-3.mp4",
+            "descripcion": "Dance Cover de Gwiyomi Queens"
+          }
+        ]
+      },
+      "pistasAudio": [
+        {
+          "id": "",
+          "archivo": "",
+          "formato": "",
+          "duracion": "",
+          "tamano": "",
+          "presentacion": "",
+          "tipoPresentacion": "",
+          "canciones": [],
+          "eventoId": ""
+        }
+      ]
+    },
+    {
+      "id": "merxi",
+      "nombre": "Merxi",
+      "ciudad": "La Paz",
+      "integrantesCantidad": 1,
+      "esSolista": true,
+      "anioFormacion": 2025,
+      "estilos": ["Solo", "Boy Groups", "Girl Groups"],
+      "descripcion": "¡Hola! Soy Merxi, bailarina de K-Pop Cover Dance de La Paz, Bolivia.\n\nAunque comencé a compartir mis dance covers en TikTok durante 2025, el baile forma parte de mi vida desde mucho antes. Me gusta aprender coreografías, explorar diferentes estilos y encontrar mi propia manera de interpretar cada canción.\n\nSoy STAY y Stray Kids es una de mis principales inspiraciones dentro del K-Pop. Disfruto especialmente las coreografías llenas de energía, actitud y movimientos que representan un verdadero desafío.",
+      "fotoPerfil": "../assets/images/artistas/merxi/foto-perfil-merxi.jpeg",
+      "fotosDestacadas": ["../assets/images/artistas/merxi/foto-destacada-merxi.png"],
+      "contacto": {
+        "whatsapp": "",
+        "instagram": "https://www.instagram.com/mer.tothe.xi",
+        "tiktok": "https://www.tiktok.com/@merxiiified",
+        "youtube": "",
+        "facebook": "",
+        "x": "",
+        "correo": "",
+        "otros": ""        
+      },
+      "integrantes": [
+        {
+          "nombre": "Rebeca",
+          "edad": 21,
+          "rol": ["Bailarina solista"],
+          "presentacion": "Aunque en el mundo del K-Pop Cover Dance me conocen como Merxi, mi nombre real es Rebeca. Me encanta bailar y aprender coreografías de mis artistas favoritos. Siempre estoy buscando nuevas coreografías y retos para seguir mejorando como bailarina.",
+          "foto": "../assets/images/artistas/merxi/foto-merxi.png"
+        }
+      ],
+      "portafolio": {
+        "descripcion": "Un espacio donde reúno mis dance covers, fotografías y proyectos como bailarina solista. Aquí podrás encontrar algunas de mis interpretaciones favoritas, coreografías que han representado nuevos retos y diferentes momentos de mi recorrido en el K-Pop Cover Dance.",
+        "tituloFotos": "Mi galería",
+        "tituloVideos": "Mis Dance Covers",
+        "fotografias": [
+          {
+            "id": "foto-merxi-1",
+            "ruta": "../assets/images/artistas/merxi/foto-merxi-1.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "foto-merxi-2",
+            "ruta": "../assets/images/artistas/merxi/foto-merxi-2.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "foto-merxi-3",
+            "ruta": "../assets/images/artistas/merxi/foto-destacada-merxi.png",
+            "descripcion": ""
+          }
+        ],
+        "videos": [
+          {
+            "id": "vid-1",
+            "ruta": "../assets/images/artistas/merxi/cover-1.mp4",
+            "descripcion": "Cover Dance"
+          },
+          {
+            "id": "vid-2",
+            "ruta": "../assets/images/artistas/merxi/cover-2.mp4",
+            "descripcion": "Presentación en vivo"
+          }
+        ]
+      },
+      "pistasAudio": [
+        {
+          "id": "",
+          "archivo": "",
+          "formato": "",
+          "duracion": "",
+          "tamano": "",
+          "presentacion": "",
+          "tipoPresentacion": "",
+          "canciones": [],
+          "eventoId": ""
+        }
+      ]
+    },
+    {
+      "id": "born-to-dance",
+      "nombre": "BTD Born to Dance",
+      "ciudad": "La Paz",
+      "integrantesCantidad": 7,
+      "esSolista": false,
+      "anioFormacion": 2022,
+      "estilos": ["Boy Groups", "Girl Groups", "Co-ed Groups"],
+      "descripcion": "¡Somos Born To Dance, también conocidos como BTD!\n\nSomos un grupo de K-Pop Cover Dance de La Paz, Bolivia, formado por seis chicas y un chico unidos por nuestra pasión por el baile y la música. Nuestro principal referente es BTS, grupo del que disfrutamos interpretar coreografías y transmitir toda su energía sobre el escenario.\n\nAunque BTS ocupa un lugar especial en nuestro repertorio, también nos gusta salir de nuestra zona de confort y explorar canciones de otros grupos masculinos y femeninos. Nos encanta experimentar con diferentes conceptos, estilos y coreografías que nos permitan demostrar nuestra versatilidad como equipo.\n\nCreemos que cada presentación es una oportunidad para compartir lo que hacemos, conectar con el público y seguir mejorando como bailarines. Detrás de cada cover hay ensayos, coordinación, esfuerzo y, sobre todo, muchas ganas de dar un buen espectáculo.\n\nNuestro objetivo es seguir creciendo, participar en nuevos eventos y hacer que cada presentación sea una experiencia memorable tanto para nosotros como para quienes nos acompañan.\n\n¡Esto es Born To Dance! Nos vemos en el escenario.",
+      "fotoPerfil": "../assets/images/artistas/BTD/foto-perfil-BTD.jpeg",
+      "fotosDestacadas": ["../assets/images/artistas/BTD/foto-destacada-BTD.jpg"],
+      "contacto": {
+        "whatsapp": "+591 782445612",
+        "instagram": "",
+        "tiktok": "https://www.tiktok.com/@born_to_dance70",
+        "youtube": "",
+        "facebook": "https://www.facebook.com/profile.php?id=100065674141574",
+        "x": "",
+        "correo": "",
+        "otros": ""
+      },
+      "integrantes": [
+        {
+          "nombre": "Carolina",
+          "edad": 23,
+          "rol": ["Líder", "Organizadora"],
+          "presentacion": "¡Hola! Soy Caro, líder de BTD. Me encargo de coordinar algunas de nuestras actividades y procurar que todo funcione durante los ensayos y las presentaciones. Me gusta mucho aprender coreografías y trabajar junto a mis compañeros para conseguir que cada cover salga lo mejor posible. Ser parte de este grupo me ha permitido crecer como bailarina y compartir experiencias increíbles.",
+          "foto": "../assets/images/artistas/BTD/foto-integrante-BTD-1.jpg"
+        },
+        {
+          "nombre": "Daniela",
+          "edad": 22,
+          "rol": ["Bailarina"],
+          "presentacion": "¡Buenas! Me llamo Daniela. Disfruto especialmente aprender coreografías de BTS y trabajar en los detalles de cada movimiento. Me gusta que nuestras presentaciones tengan fuerza, precisión y buena sincronización. Siempre estoy dispuesta a aprender nuevos estilos y aportar ideas para nuestros próximos covers.",
+          "foto": "../assets/images/artistas/BTD/foto-integrante-BTD-2.jpg"
+        },
+        {
+          "nombre": "Camila",
+          "edad": 21,
+          "rol": ["Bailarina", "Creadora de contenido"],
+          "presentacion": "Hola, soy Camila y soy parte de BTD :) Me encanta bailar y también disfruto capturar los momentos que vivimos como grupo. Los ensayos, las grabaciones y las presentaciones son algunas de mis partes favoritas de esta experiencia. Me gusta experimentar con diferentes conceptos y participar en proyectos nuevos.",
+          "foto": "../assets/images/artistas/BTD/foto-integrante-BTD-3.jpg"
+        },
+        {
+          "nombre": "Fer",
+          "edad": 23,
+          "rol": ["Bailarina"],
+          "presentacion": "¡Hola! Soy Fernanda, pero me pueden llamar Fer. Me gustan las coreografías con mucha energía y actitud, especialmente las de boy groups. Disfruto aprender pasos complicados y trabajar hasta conseguir que cada movimiento se vea natural. Para mí, BTD es un espacio donde puedo divertirme, aprender y seguir desarrollándome como bailarina.",
+          "foto": "../assets/images/artistas/BTD/foto-integrante-BTD-4.jpg"
+        },
+        {
+          "nombre": "Andy",
+          "edad": 22,
+          "rol": ["Bailarina", "Apoyo de vestuario"],
+          "presentacion": "Soy Andrea. Me encanta la variedad de conceptos que ofrece el K-Pop, desde los más elegantes hasta los más intensos. Disfruto preparar cada presentación y prestar atención a los detalles que ayudan a representar mejor a los artistas originales. Estoy muy contenta de formar parte de este equipo.",
+          "foto": "../assets/images/artistas/BTD/foto-integrante-BTD-5.jpg"
+        },
+        {
+          "nombre": "Lucía",
+          "edad": 19,
+          "rol": ["Bailarina"],
+          "presentacion": "¡Holaa! Soy Lucía, la maknae de BTD jajaja. Me gusta aprender coreografías nuevas, especialmente las de girl groups, aunque también disfruto mucho los covers de BTS. Siempre intento dar lo mejor de mí en cada ensayo y aprovechar cada oportunidad para ganar experiencia sobre el escenario.",
+          "foto": "../assets/images/artistas/BTD/foto-integrante-BTD-6.jpg"
+        },
+        {
+          "nombre": "Gabriel",
+          "edad": 23,
+          "rol": ["Bailarín"],
+          "presentacion": "¡Qué tal! Soy Gabriel y soy el único chico de BTD. Me gusta especialmente bailar coreografías de BTS y otros boy groups. Disfruto los desafíos que implica trabajar en equipo, mantener la sincronización y conseguir que cada presentación transmita la energía de la canción. ¡Siempre listo para nuestro próximo cover!",
+          "foto": "../assets/images/artistas/BTD/foto-integrante-BTD-7.jpg"
+        }
+      ],
+      "portafolio": {
+        "descripcion": "",
+        "tituloFotos": "BTD en fotografías",
+        "tituloVideos": "Nuestros Dance Covers",
+        "fotografias": [
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/BTD/foto-grupal-BTD-1.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/BTD/foto-grupal-BTD-2.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/BTD/foto-destacada-BTD.jpg",
+            "descripcion": ""
+          }
+        ],
+        "videos": [
+          {
+            "id": "",
+            "ruta": "",
+            "descripcion": ""
+          }
+        ]
+      },
+      "pistasAudio": [
+        {
+          "id": "",
+          "archivo": "",
+          "formato": "",
+          "duracion": "",
+          "tamano": "",
+          "presentacion": "",
+          "tipoPresentacion": "",
+          "canciones": [],
+          "eventoId": ""
+        }
+      ]
+    },
+    {
+      "id": "new-cute-boys",
+      "nombre": "New Cute Boys",
+      "ciudad": "La Paz",
+      "integrantesCantidad": 5,
+      "esSolista": false,
+      "anioFormacion": 2018,
+      "estilos": ["Boy Groups"],
+      "descripcion": "Somos New Cute Boys, un grupo de K-Pop Dance Cover de La Paz, Bolivia. Comenzamos este proyecto el 3 de febrero de 2018, con muchas ganas de bailar, aprender coreografías y compartir nuestra pasión por el K-Pop.\n\nDesde nuestros inicios hemos pasado por diferentes etapas y formaciones. A lo largo de estos años, alrededor de 18 chicos han formado parte de NCB. Algunos nos acompañaron desde el comienzo y otros se fueron sumando en el camino. Cada uno aportó algo especial al grupo y nos dejó momentos que recordamos con mucho cariño.\n\nHemos tenido la oportunidad de participar en distintos eventos, tanto como invitados como en competencias de baile. Incluso conseguimos el tercer lugar en nuestro primer concurso como grupo. Con el tiempo también llegaron otros reconocimientos, obteniendo primeros, segundos y terceros lugares en diferentes competencias.\n\nActualmente somos cinco integrantes y seguimos disfrutando de lo que más nos gusta: bailar. Nuestro fuerte son los covers de Boy Groups, aunque también nos animamos a probar coreografías de otros artistas y explorar nuevos estilos.\n\nGracias a todos los que alguna vez formaron parte de New Cute Boys y a quienes siguen acompañándonos. \n\n¡Somos New Cute Boys y todavía tenemos mucho por bailar!",
+      "fotoPerfil": "../assets/images/artistas/NCB/foto-perfil-ncb.jpg",
+      "fotosDestacadas": ["../assets/images/artistas/NCB/foto-destacada-ncb-1.jpg"],
+      "contacto": {
+        "whatsapp": "+591 77524479",
+        "instagram": "",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": "https://www.facebook.com/NewCuteBoys",
+        "x": "",
+        "correo": "",
+        "otros": ""        
+      },
+      "integrantes": [
+        {
+          "nombre": "Rodrigo",
+          "edad": 27,
+          "rol": ["Líder", "Bailarín", "Coordinador"],
+          "presentacion": "Soy Rodrigo, líder de New Cute Boys. He sido parte de diferentes etapas del grupo y he podido vivir muchas experiencias junto a los chicos. Me gusta organizar los ensayos, coordinar las actividades y procurar que cada presentación refleje nuestro esfuerzo como equipo. Para mí, NCB representa años de trabajo, amistad y pasión por el baile.",
+          "foto": "../assets/images/artistas/NCB/foto-integrante-ncb-1.jpg"
+        },
+        {
+          "nombre": "Samuel",
+          "edad": 25,
+          "rol": ["Bailarín", "Coreógrafo"],
+          "presentacion": "Soy Samuel. Disfruto trabajar en los detalles de cada coreografía y conseguir que nuestros movimientos se vean limpios y coordinados. Me gustan especialmente los covers que requieren precisión, fuerza y buena interpretación.",
+          "foto": "../assets/images/artistas/NCB/foto-integrante-ncb-2.jpg"
+        },
+        {
+          "nombre": "Shangi",
+          "edad": 24,
+          "rol": ["Bailarín"],
+          "presentacion": "Soy Shangi, integrante de New Cute Boys. Me encanta aprender coreografías y participar en competencias, especialmente por la emoción de compartir el escenario con otros grupos.",
+          "foto": "../assets/images/artistas/NCB/foto-integrante-ncb-3.jpg"
+        },
+        {
+          "nombre": "Ever",
+          "edad": 26,
+          "rol": ["Bailarín", "Apoyo de ensayos"],
+          "presentacion": "Soy Ever. Para mí, bailar requiere constancia, paciencia y trabajo en equipo. Me gusta practicar hasta conseguir que cada movimiento salga correctamente y aportar al ambiente de los ensayos. Las competencias y presentaciones han sido experiencias importantes que me motivan a seguir creciendo como bailarín.",
+          "foto": "../assets/images/artistas/NCB/foto-integrante-ncb-4.jpg"
+        },
+        {
+          "nombre": "Dilan",
+          "edad": 22,
+          "rol": ["Bailarín"],
+          "presentacion": "Soy Dilan, uno de los integrantes de New Cute Boys. Me gustan las coreografías dinámicas y los conceptos con mucha energía. Disfruto aprender nuevos pasos y participar en proyectos que nos permitan mostrar diferentes facetas del grupo.",
+          "foto": "../assets/images/artistas/NCB/foto-integrante-ncb-5.jpg"
+        }
+      ],
+      "portafolio": {
+        "descripcion": "Este portafolio reúne una selección de los trabajos y presentaciones de New Cute Boys a lo largo de su trayectoria. Nuestra historia está formada por distintas generaciones de integrantes, escenarios y experiencias que nos ayudaron a crecer como grupo. Aquí encontrarás fotografías de nuestras diferentes formaciones, eventos, competencias y videos de nuestras coreografías.",
+        "tituloFotos": "Nuestra historia en imágenes",
+        "tituloVideos": "Presentaciones y Dance Covers",
+        "fotografias": [
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/NCB/foto-grupal-ncb-1.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/NCB/foto-grupal-ncb-2.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/NCB/foto-destacada-ncb-1.jpg",
+            "descripcion": ""
+          }
+        ],
+        "videos": [
+          {
+            "id": "",
+            "ruta": "",
+            "descripcion": ""
+          }
+        ]
+      },
+      "pistasAudio": [
+        {
+          "id": "",
+          "archivo": "",
+          "formato": "",
+          "duracion": "",
+          "tamano": "",
+          "presentacion": "",
+          "tipoPresentacion": "",
+          "canciones": [],
+          "eventoId": ""
+        }
+      ]
+    },
+    {
+      "id": "maria-jose",
+      "nombre": "María-José",
+      "ciudad": "Cochabamba",
+      "integrantesCantidad": 1,
+      "esSolista": true,
+      "anioFormacion": 2023,
+      "estilos": ["Solo", "Girl Groups"],
+      "descripcion": "¡Hola! Soy María-José, bailarina de K-Pop Cover Dance de Cochabamba, Bolivia.\n\nDesde 2023 comparto mi pasión por el baile a través de covers de mis artistas favoritas. Mi trabajo se enfoca principalmente en coreografías de Girl Groups y solistas femeninas, géneros que me permiten explorar diferentes estilos, conceptos y formas de expresión.\n\nMe gusta trabajar en los detalles de cada coreografía, desde la precisión de los movimientos hasta la interpretación y presencia escénica. Cada cover representa un nuevo desafío y una oportunidad para mejorar como bailarina.\n\nEn este espacio encontrarás parte de mi recorrido en el K-Pop Cover Dance, incluyendo videos, fotografías y proyectos en los que he participado.\n\nMi objetivo es seguir creciendo, asumir nuevos retos y disfrutar cada oportunidad de compartir el escenario con otros amantes del K-Pop.",
+      "fotoPerfil": "../assets/images/artistas/maria-jose/foto-perfil-mariajose.jpg",
+      "fotosDestacadas": ["../assets/images/artistas/maria-jose/foto-destacada-MJ-1.jpg", "../assets/images/artistas/maria-jose/foto-destacada-MJ-2.jpg", "../assets/images/artistas/maria-jose/foto-perfil-mariajose.jpg"],
+      "contacto": {
+        "whatsapp": "+591 68722459",
+        "instagram": "",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": "",
+        "x": "",
+        "correo": "mariajosekcd@gmail.com",
+        "otros": ""
+      },
+      "integrantes": [
+        {
+          "nombre": "María-José",
+          "edad": 22,
+          "rol": ["Bailarina solista", "Cover Dancer"],
+          "presentacion": "Soy María-José, bailarina solista de K-Pop Cover Dance. Me especializo en coreografías de Girl Groups y solistas, disfrutando especialmente de los diferentes conceptos y estilos que ofrece el K-Pop. Me interesa cuidar tanto la ejecución técnica como la interpretación de cada canción. Siempre estoy buscando nuevos retos, aprendiendo coreografías y trabajando para mejorar mi desempeño como bailarina.",
+          "foto": "../assets/images/artistas/maria-jose/foto-destacada-MJ-1.jpg"
+        }
+      ],
+      "portafolio": {
+        "descripcion": "Este portafolio reúne una selección de mis trabajos como bailarina de K-Pop Cover Dance. Aquí podrás encontrar videos de coreografías, sesiones fotográficas y material de diferentes proyectos. Es un espacio para mostrar mi evolución, experiencia y versatilidad en el baile.",
+        "tituloFotos": "Mis fotos",
+        "tituloVideos": "Mis videos",
+        "fotografias": [
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/maria-jose/foto-destacada-MJ-1.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/maria-jose/foto-destacada-MJ-2.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/maria-jose/foto-MJ-3.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/maria-jose/foto-MJ-4.jpg",
+            "descripcion": ""
+          },
+          {
+            "id": "",
+            "ruta": "../assets/images/artistas/maria-jose/foto-perfil-mariajose.jpg",
+            "descripcion": ""
+          }
+        ],
+        "videos": [
+          {
+            "id": "",
+            "ruta": "",
+            "descripcion": ""
+          }
+        ]
+      },
+      "pistasAudio": [
+        {
+          "id": "",
+          "archivo": "",
+          "formato": "",
+          "duracion": "",
+          "tamano": "",
+          "presentacion": "",
+          "tipoPresentacion": "",
+          "canciones": [],
+          "eventoId": ""
+        }
+      ]
+    },
+    {
+      "id": "k-pulse",
+      "nombre": "K-PULSE",
+      "ciudad": "La Paz",
+      "integrantesCantidad": 6,
+      "esSolista": false,
+      "anioFormacion": 2020,
+      "estilos": ["Girl Groups", "Boy Groups", "Co-ed Groups"],
+      "descripcion": "",
+      "fotoPerfil": "../assets/images/sin-imagen.png",
+      "fotosDestacadas": [],
+      "contacto": {
+        "whatsapp": "",
+        "instagram": "",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": "",
+        "x": "",
+        "correo": "",
+        "otros": ""
+      },
+      "integrantes": [
+        {
+          "nombre": "",
+          "edad": null,
+          "rol": [],
+          "presentacion": "",
+          "foto": ""
+        }
+      ],
+      "portafolio": {
+        "descripcion": "",
+        "tituloFotos": "Nuestras fotos",
+        "tituloVideos": "Nuestros videos",
+        "fotografias": [
+          {
+            "id": "",
+            "ruta": "",
+            "descripcion": ""
+          }
+        ],
+        "videos": [
+          {
+            "id": "",
+            "ruta": "",
+            "descripcion": ""
+          }
+        ]
+      },
+      "pistasAudio": [
+        {
+          "id": "pista-1",
+          "archivo": "BTS_ARIRANG_Medley.mp3",
+          "formato": "MP3",
+          "duracion": "4:32",
+          "tamano": "8.4 MB",
+          "presentacion": "K-PULSE - ARIRANG Tour Medley",
+          "tipoPresentacion": "Mashup / Medley",
+          "canciones": ["Hooligan", "Aliens", "FYA"],
+          "eventoId": "evt-army-experience"
+        },
+        {
+          "id": "pista-2",
+          "archivo": "this_that_remix.mp3",
+          "formato": "MP3",
+          "duracion": "3:57",
+          "tamano": "7.7 MB",
+          "presentacion": "K-PULSE - This & That remix presentation",
+          "tipoPresentacion": "Remix",
+          "canciones": ["This & That"],
+          "eventoId": "evt-halloween-minchan"
+        }
+      ]
+    }
+  ]
+}

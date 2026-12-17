@@ -101,6 +101,7 @@
 .sobre-evento p {
     font-size: var(--font-body-M);
     margin-bottom: var(--s16);
+    white-space: pre-line;
 }
 
 .sobre-evento h4 {

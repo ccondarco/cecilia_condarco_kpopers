@@ -31,7 +31,7 @@
 }
 
 .perfil-datos p {
-    font-size: var(--font-body-L);
+    font-size: var(--font-body-M);
     margin-bottom: var(--s8);
 }
 
@@ -66,20 +66,25 @@
     color: var(--text-white);
 }
 
-.perfil-tabs a {
+.perfil-tabs a, .perfil-tabs button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: var(--s16) var(--s16);
-    font-size: var(--font-body-M);
-    opacity: 0.8;
-    transition: 0.3s;
+    background: transparent;
+    border: none;
+    border-radius: 0;
 
-    opacity: 1;
-    color: var(--text-white);
+    font-family: var(--font-principal);
+    font-size: var(--font-body-M);
     font-weight: 600;
-    border-bottom: none;
-    height: 100%;
+    color: var(--text-white);
+    opacity: 1;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-.perfil-tabs a:hover, .perfil-tabs .tab-activa {
+.perfil-tabs a:hover, .perfil-tabs button:hover, .perfil-tabs .tab-activa {
     opacity: 1;
     background-color: var(--primary-60);
 }

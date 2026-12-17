@@ -116,6 +116,7 @@
 .evento-descripcion {
     font-size: var(--font-caption-L);
     margin-bottom: var(--s16);
+    white-space: pre-line;
 }
 
 .evento-hora {

@@ -19,13 +19,13 @@
         "facebook": "",
         "x": "",
         "correo": "",
-        "otros": ""        
+        "otros": ""
       },
       "integrantes": [
         {
           "nombre": "",
           "edad": null,
-          "rol": "",
+          "rol": [],
           "presentacion": "",
           "foto": ""
         }

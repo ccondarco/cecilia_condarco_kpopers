@@ -1,0 +1,342 @@
+{
+  "eventos": [
+    {
+      "id": "evt-halloween-min-chan",
+      "titulo": "HALLOWEEN MIN CHAN: THIS & THAT",
+      "subtitulo": "",
+      "visibleEnEventos": false,
+      "imagenBanner": "../assets/images/eventos/evento-halloween-minchan.jpg",
+      "fecha": "17 de OCTUBRE de 2026",
+      "hora": "16:00",
+      "lugar": {
+        "recinto": "Salon FusionArte",
+        "direccion": "Prado casi esq. Colombia 2do piso",
+        "ciudad": "La Paz"
+      },
+      "precioEntrada": "THIS: Bs. 50 | THAT: Bs. 25 | GENERAL: Bs. 15",
+      "descripcionBreve": "Tarde temática de Halloween dedicada a Min Chan (Bang Chan y Lee Know) para STAY en La Paz, con proyección especial, misiones, dango Mitarashi, 100 volteretas challenge, dinámica para disfrazar a tu SKZOO, juegos y sorpresas.",
+      "organizador": {
+        "nombre": "Stray Kids Everywhere All Around The World - La Paz-Bolivia",
+        "descripcion": "Comunidad organizadora de encuentros y actividades temáticas de Stray Kids en La Paz, Bolivia",
+        "whatsapp": "+591 78753244",
+        "grupoWhatsapp": "",
+        "facebook": "",
+        "tiktok": "https://vt.tiktok.com/ZSbJcP1gS/",
+        "instagram": "",
+        "x": "",
+        "youtube": "",
+        "correo": "",
+        "otros": ""
+      },
+      "descripcionDetallada": "🕸️ 🎃 HALLOWEEN MIN CHAN: THIS & THAT 🎃 🕸️\n\n¿Lista para la tarde más divertida del mes, STAY? 🖤✨\nMisiones, risas y mucho Min Chan te esperan 🐺🐰\n\n‧₊˚ ⋅  INFO  ⋅ ˚₊‧\n\n📅 17 de octubre \n🕓 16:00 hrs \n📍 Salón FusionArte \n\n‧₊˚ ⋅  ¿QUÉ TENDREMOS?  ⋅ ˚₊‧\n\n🎬 Proyección especial Min Chan\n🐺💪 Misión Bang Chan\n🐰🎀 Misión Lee Know\n🍡 Comeremos dango Mitarashi \n🤸‍♀️💫 100 volteretas challenge\n🧸🎃 ¡Disfraza a tu SKZOO!\nhttps://vt.tiktok.com/ZSbkchNqA/\n🎁🎉 Juegos y sorpresitas\n\n‧₊˚ ⋅  ENTRADAS  ⋅ ˚₊‧\n\n🌙✨ THIS — 50 Bs \n   ⬜ Almohada 20x30 (Bias 🐺 o 🐰)\n   🍡 Dango Mitarashi 😋\n    🛍️ Bolsa de tela\n    🖼️ 1 Cuadro A4 (Bias 🐺 o 🐰) \n   💌 1 Postal Min-Chan\n   🃏 2 Photocards Min-Chan \n   ⚰️🍬 Cajita de Halloween + dulces 🎃\ncupos limitados, personalización de la entrada hasta el 5 de octubre\n\n⭐💛 THAT — 25 Bs \n    🛍️ Bolsa de tela\n    🍡 Dango Mitarashi\n    🖼️ 1 Cuadro A4\n    🃏 2 Photocards Min-Chan\n    🍭🍬 Dulces\n\n✨🖤 GENERAL — 15 Bs 💸\n    🃏 2 Photocards Min-Chan\n    🖼️ 1 Cuadro A4\n    🍬 Dulces\n\n⚠️ cupos limitados, personalización de las entradas hasta el 5 de octubre\n📲 Reserva por WhatsApp: \n🐺 78753244 \nTikTok\nhttps://vt.tiktok.com/ZSbJcP1gS/\n\nTe esperamos, STAY! 🖤🎃\nStray Kids everywhere all around the world La Paz Bolivia 🇧🇴",
+      "convocatoria": {
+        "id": "conv-halloween-min-chan",
+        "abierta": true,
+        "descripcion": "",
+        "categoriasParticipacion": [
+          {
+            "nombre": "Dance Cover Grupal",
+            "descripcion": "Presentaciones grupales de coreografías de Stray Kids."
+          },
+          {
+            "nombre": "Dance Cover Solista",
+            "descripcion": "Presentaciones individuales de coreografías de los integrantes de Stray Kids."
+          }
+        ],
+        "requisitos": [],
+        "requisitosAudio": {
+          "formato": "",
+          "calidadRecomendada": "",
+          "tamanoMaximo": "",
+          "duracionMaxima": "",
+          "notasImportantes": []
+        },
+        "materialSolicitado": "",
+        "fechasImportantes": {
+          "cierreInscripciones": "5 de octubre de 2026",
+          "fechaPresentacion": "17 de octubre de 2026"
+        }
+      }
+    },
+    {
+      "id": "evt-lilys-scary-night",
+      "titulo": "LILY'S SCARY NIGHT",
+      "subtitulo": "",
+      "visibleEnEventos": true,
+      "imagenBanner": "../assets/images/eventos/evento-lilys-scary-night.jpg",
+      "fecha": "24 de OCTUBRE de 2026",
+      "hora": "16:30 - 19:00",
+      "lugar": {
+        "recinto": "BOULEVARD CAMACHO",
+        "direccion": "Av. Camacho esq. Calle Bueno",
+        "ciudad": "La Paz, Bolivia"
+      },
+      "precioEntrada": "",
+      "descripcionBreve": "NMIXX LA PAZ BOLIVIA te invita a celebrar el cumpleaños de nuestra Golden Voice LILY.",
+      "organizador": {
+        "nombre": "NMIXX La Paz - Bolivia",
+        "descripcion": "Fanclub Oficial de Nmixx en La Paz Bolivia",
+        "whatsapp": "",
+        "grupoWhatsapp": "https://chat.whatsapp.com/HbTmMNYjPv82jiY2tgQOoU",
+        "facebook": "https://www.facebook.com/NmixxLPBolivia",
+        "tiktok": "https://www.tiktok.com/@nmixx_lapaz_bolivia",
+        "instagram": "https://instagram.com/nmixx_lapaz_bolivia",
+        "x": "https://x.com/NmixxLPBolivia",
+        "youtube": "",
+        "correo": "",
+        "otros": ""
+      },
+      "descripcionDetallada": "🎃| LILY'S SCARY NIGHT |🎃\n⋅•⋅⊰∙∘☽༓☾∘∙⊱⋅•⋅\nNMIXX 𝐿𝐴 𝑃𝐴𝑍 𝐵𝑂𝐿𝐼𝑉𝐼𝐴 🇧🇴\nte invita a celebrar el cumpleaños de nuestra Golden Voice LILY🥳\n\n👻🎃👻🎃👻🎃👻🎃👻🎃👻🎃👻\n\n📍 𝐸𝑠𝑡𝑎 𝑎𝑐𝑡𝑖𝑣𝑖𝑑𝑎𝑑 𝑒𝑠𝑡á 𝑜𝑟𝑔𝑎𝑛𝑖𝑧𝑎𝑛𝑑a 𝑒𝑠𝑝𝑒𝑐𝑖𝑎𝑙𝑚𝑒𝑛𝑡𝑒 𝑝𝑎𝑟𝑎 NSWER's &  𝑃𝑢𝑏𝑙𝑖𝑐o 𝑒𝑛 𝐺𝑒𝑛𝑒𝑟𝑎𝑙 📍\n\n👻 ━━━━━━✧✧━━━━━━ 👻\n\n🏆˚ ༘♡ ⋆｡˚ Juegos, Dinámicas, Recuerditos y más sorpresas\n👯˚ ༘♡ ⋆｡˚ 𝙍𝙖𝙣𝙙𝙤𝙢 𝙊𝙡𝙙 𝙎𝙘𝙝𝙤𝙤𝙡\n👯˚ ༘♡ ⋆｡˚ 𝙍𝙖𝙣𝙙𝙤𝙢 𝙉𝙚𝙬 𝙎𝙘𝙝𝙤𝙤𝙡\n\n🕺˚ ༘♡ ⋆｡˚ Sector de fotos\n\n━━━━━━✧✧━━━━━━\n🎃 ¡SPECIAL HALLOWEEN SORPRESA!🎃\n\nElige tu set favorito:\n\n👻 Kawaii Pack\n\n* 📷 Photocard de Lily (o aleatoria de NMIXX).\n* 🦴 Pinza Skeleton-Rose.\n* 🦁 Llavero Dandelion (Fanmade).\n\n🎃 Scary Pack\n\n* 📷 Photocard de Lily (o aleatoria de NMIXX).\n* 👑 Diadema festiva con luces LED.\n* 🦁 Llavero Dandelion (Fanmade).\n\n⚠️ Merch exclusiva y limitada organizada por el club NMIXX La Paz-Bolivia.\n\n📩 Reservas e información: 67345981\n━━━━━━✧✧━━━━━━\n\n🎃 ¿𝙲𝚞á𝚗𝚍𝚘 𝚢 𝚍ó𝚗𝚍𝚎? 🎃\n\n╭══════⊂(^(工)^)⊃══════╮\n👻 ♡¸.•*𝙻𝚞𝚐𝚊𝚛: Boulevard Camacho (parte de abajo)\n🎃 ♡¸.•*𝙵𝚎𝚌𝚑𝚊: Viernes 23 de Octubre\n🦇 ♡¸.•*𝙷𝚘𝚛𝚊: 17:30 𝐩𝐦\n╰══════⊂(^(工)^)⊃══════\n\nೃ⁀➷ℕ𝕄𝕀𝕏𝕏 𝕃𝔸 ℙ𝔸ℤ 𝔹𝕆𝕃𝕀𝕍𝕀𝔸 シ︎\n╰┈⫸𝙁𝘼𝙉𝘾𝙇𝙐𝘽 𝙊𝙁𝙄𝘾𝙄𝘼𝙇🐋💕",
+      "convocatoria": {
+        "id": "",
+        "abierta": false,
+        "descripcion": "",
+        "categoriasParticipacion": [
+          {
+            "nombre": "",
+            "descripcion": ""
+          }
+        ],
+        "requisitos": [],
+        "requisitosAudio": {
+          "formato": "",
+          "calidadRecomendada": "",
+          "tamanoMaximo": "",
+          "duracionMaxima": "",
+          "notasImportantes": []
+        },
+        "materialSolicitado": "",
+        "fechasImportantes": {
+          "cierreInscripciones": "",
+          "fechaPresentacion": ""
+        }
+      }
+    },
+    {
+      "id": "evt-army-experience",
+      "titulo": "ARMY EXPERIENCE",
+      "subtitulo": "BTS WORLD TOUR ARIRANG - LIVE VIEWING",
+      "visibleEnEventos": true,
+      "imagenBanner": "../assets/images/eventos/evento-army-experience.jpg",
+      "fecha": "24 de OCTUBRE de 2026",
+      "hora": "18:00",
+      "lugar": {
+        "recinto": "MEGACENTER Irpavi",
+        "direccion": "Av. Rafael Pabón, IRPAVI",
+        "ciudad": "La Paz, Bolivia"
+      },
+      "precioEntrada": "Gratis",
+      "descripcionBreve": "Proyección en Vivo del BTS WORLD TOUR ARIRANG en exclusiva desde Buenos Aires, Argentina. Con actividades antes y después de la proyección.",
+      "organizador": {
+        "nombre": "BTS La Paz BOLIVIA",
+        "descripcion": "Fanclub oficial de Bolivia en La Paz",
+        "whatsapp": "+591 61151529",
+        "grupoWhatsapp": "https://chat.whatsapp.com/DIPAY7zKA8S4D51d94yENX",
+        "facebook": "https://www.facebook.com/BTSARMYLaPaz/",
+        "tiktok": "https://www.tiktok.com/@btslapaz",
+        "instagram": "https://www.instagram.com/BTSBolivia",
+        "x": "https://x.com/BTSLaPaz",
+        "youtube": "",
+        "correo": "btsarmyboliviaoficial@gmail.com",
+        "otros": ""
+      },
+      "descripcionDetallada": "¡Prepárate para vivir la experiencia de BTS en pantalla grande!\n\nBTS La Paz BOLIVIA te invita a disfrutar de una proyección especial del BTS WORLD TOUR ARIRANG, transmitida en exclusiva desde Buenos Aires, Argentina.\n\nPero la experiencia no termina con la proyección. Hemos preparado diferentes actividades para compartir, disfrutar y celebrar juntos nuestra pasión por BTS.\n\nACTIVIDADES\nRandom Dance.\nPresentaciones de K-pop Dance Cover.\nIntercambio de freebies.\nDinámicas y sorpresas.\n¡Mucho más!\n\n¡No olvides traer tu lightstick y tus ganas de disfrutar!💜",
+      "convocatoria": {
+        "id": "conv-army-experience",
+        "abierta": true,
+        "descripcionBreve": "Proyección en Vivo del BTS WORLD TOUR ARIRANG en exclusiva desde Buenos Aires, Argentina. Presentaciones de grupos de Dance Cover de BTS y solistas Dance Cover de los integrantes individuales de BTS. Las presentaciones se realizarán al terminar la proyección, a Hrs. 20:00.",
+        "descripcionDetallada": "¡El escenario de ARMY EXPERIENCE también es para ti!\n\nInvitamos a las agrupaciones y solistas de K-pop Dance Cover a formar parte de esta experiencia especial dedicada a celebrar la música, el talento y la pasión por BTS.\n\nBuscamos presentaciones que permitan compartir el trabajo y la creatividad de la comunidad Dance Cover de La Paz, a través de coreografías grupales o interpretaciones individuales de los integrantes de BTS.\n\nLas presentaciones se llevarán a cabo una vez finalizada la proyección del BTS WORLD TOUR ARIRANG, a partir de las 20:00. Cada agrupación o solista podrá participar con una única presentación, eligiendo entre la modalidad grupal o solista.\n\n¡Prepara tu coreografía, reúne tu energía y sé parte de ARMY EXPERIENCE!",
+        "categoriasParticipacion": [
+          {
+            "nombre": "Dance Cover Grupal",
+            "descripcion": "Presentaciones grupales de coreografías de BTS."
+          },
+          {
+            "nombre": "Dance Cover Solista",
+            "descripcion": "Presentaciones individuales de coreografías de los integrantes de BTS."
+          }
+        ],
+        "requisitos": ["Ser una agrupación de BTS Dance Cover o solista.", "Contar con una presentación preparada.", "Enviar la pista de audio correspondiente.", "Cumplir con los horarios establecidos por la organización."],
+        "requisitosAudio": {
+          "formato": "MP3",
+          "calidadRecomendada": "de 256 kbps a 320 kbps",
+          "tamanoMaximo": "20 MB",
+          "duracionMaxima": "5 minutos",
+          "notasImportantes": ["Se permite utilizar remixes y mashups de varias canciones.", "La pista debe estar editada y lista para su reproducción durante la presentación.", "Se deberá enviar un único archivo de audio por presentación.", "Verifica que el audio se reproduzca correctamente antes de enviarlo."]
+        },
+        "materialSolicitado": "Cada participante deberá enviar una única pista de audio correspondiente a su presentación.\n\nSe permiten canciones completas, remixes o mashups de diferentes canciones de BTS, siempre que estén incluidos en un solo archivo de audio y no duren más de 5 minutos.",
+        "fechasImportantes": {
+          "cierreInscripciones": "22 de octubre",
+          "fechaPresentacion": "24 de octubre"
+        }
+      }
+    },
+    {
+      "id": "evt-chanyeol-day",
+      "titulo": "PROYECTO DE VELAS - CHANYEOL DAY",
+      "subtitulo": "",
+      "visibleEnEventos": true,
+      "imagenBanner": "../assets/images/eventos/evento-chanyeol-day.jpg",
+      "fecha": "30 de OCTUBRE de 2026",
+      "hora": "17:00",
+      "lugar": {
+        "recinto": "BOULEVARD CAMACHO",
+        "direccion": "Av. Camacho esq. Calle Bueno",
+        "ciudad": "La Paz, Bolivia"
+      },
+      "precioEntrada": "Gratis",
+      "descripcionBreve": "Este año celebraremos de una manera muy especial el cumpleaños de Chanyeol. ¡Tendremos temática de Halloween!",
+      "organizador": {
+        "nombre": "Chanyeol Bolivia",
+        "descripcion": "Fanclub dedicado a Park Chanyeol en Bolivia",
+        "whatsapp": "",
+        "grupoWhatsapp": "",
+        "facebook": "https://www.facebook.com/ChanyeolBolivia/",
+        "tiktok": "",
+        "instagram": "https://www.instagram.com/chanyeol_bolivia/",
+        "x": "https://x.com/ChanyeolBolivia",
+        "youtube": "",
+        "correo": "",
+        "otros": ""
+      },
+      "descripcionDetallada": "🍒🎃━━━━━━━━━━━━━━━🎃🍒\n𝐄𝐗𝐎 𝐁𝐎𝐋𝐈𝐕𝐈𝐀🇧🇴 & 𝐂𝐇𝐀𝐍𝐘𝐄𝐎𝐋 𝐁𝐎𝐋𝐈𝐕𝐈𝐀🇧🇴\n¡Te invitan al Tradicional...! \n\n      🕯️ PROYECTO DE VELAS 🕯️\n         🍒 CHANYEOL DAY 🍒\n\n   ...A todas las EXO-L que nos han amado incondicionalmente durante 14 años, muchísimas gracias, les mostraremos aún mejores facetas de nosotros mismos en el futuro. Seamos felices, los dos.\n                                ~Chanyeol 2026\n\n🍂🎃 ¡ESTE AÑO CELEBRAREMOS DE UNA MANERA MUY ESPECIAL!🎃🍂 \n🎃👻TENDREMOS TEMÁTICA HALLOWEEN! 🎃👻\n\nEn esta ocasión tenemos el agrado de invitarte a ti  Exo-L y Yeolmae al proyecto de velas por el cumpleaños de nuestro hermoso Chanyeol ven, participa y celebra con nosotr@s una tarde super divertida de una manera distinta 🎃👻 \n\n🎃 ¿QUÉ TENDREMOS?\n\n🛍️ Bolsitas especiales para las primeras personas en llegar.\n🔥 Sorteos y muchas sorpresas más.\n🍿 Además de mucha comida y compartir momentos especiales para guardar recuerdos 🥳\n\n📌 DATOS DEL EVENTO\n\n📆Día: Viernes 30 de octubre de 2026\n📍Lugar: Plaza Camacho (parte de abajo, donde se realizan las reuniones de EXO)\n⏰ Hora: 17:00 PM\n\n🎃🍒 ¡Te esperamos para celebrar juntos el cumpleaños de nuestro querido Chanyeol!\n\nᴘᴏʀǫᴜᴇ ɪɴᴄʟᴜsᴏ ᴇɴᴛʀᴇ ᴄᴀʟᴀᴢᴀs ʏ ʟᴜᴄᴇs ᴅᴇ ʜᴀʟʟᴏᴡᴇᴇɴ ᴇ́ʟ sᴇɢᴜɪʀᴀ́ sɪᴇɴᴅᴏ ᴇʟ ᴍᴏᴛɪᴠᴏ ᴅᴇ ɴᴜᴇsᴛʀᴀ ᴄᴇʟᴇʙʀᴀᴄɪᴏ́ɴ ❤️‍🔥\n\n                 WE ARE ONE 🤍\nEXO BOLIVIA 🇧🇴 & CHANYEOL BOLIVIA 🇧🇴\n🍒🎃━━━━━━━━━━━━━━━🎃🍒",
+      "convocatoria": {
+        "id": "",
+        "abierta": false,
+        "descripcion": "",
+        "categoriasParticipacion": [
+          {
+            "nombre": "",
+            "descripcion": ""
+          }
+        ],
+        "requisitos": [],
+        "requisitosAudio": {
+          "formato": "",
+          "calidadRecomendada": "",
+          "tamanoMaximo": "",
+          "duracionMaxima": "",
+          "notasImportantes": []
+        },
+        "materialSolicitado": "",
+        "fechasImportantes": {
+          "cierreInscripciones": "",
+          "fechaPresentacion": ""
+        }
+      }
+    },
+    {
+      "id": "evt-serendipity-in-the-shadows",
+      "titulo": "SERENDIPITY IN THE SHADOWS",
+      "subtitulo": "",
+      "visibleEnEventos": true,
+      "imagenBanner": "../assets/images/eventos/evento-serendipity.jpg",
+      "fecha": "31 de OCTUBRE de 2026",
+      "hora": "14:00",
+      "lugar": {
+        "recinto": "CENTRO CULTURAL “MUNAY”",
+        "direccion": "Av. 20 de octubre entre Aspiazu y JJ Perez #2072, planta baja Edif. Atahuallpa",
+        "ciudad": "La Paz, Bolivia"
+      },
+      "precioEntrada": "Bs. 20",
+      "descripcionBreve": "¡ARMY, prepárate para una tarde mágica e inolvidable! Nos unimos como familia para celebrar el cumpleaños de nuestro querido Park Jimin.",
+      "organizador": {
+        "nombre": "ARMY 방탄소년단 Bolivia",
+        "descripcion": "Fanclub y Fanbase oficial de BTS ARMY Bolivia",
+        "whatsapp": "https://chat.whatsapp.com/K6kXetztzjSFu40U0yBjZs",
+        "grupoWhatsapp": "https://chat.whatsapp.com/F1qHzSoGEkI9uQNUPp0a9O",
+        "facebook": "https://www.facebook.com/BTSARMYBoliviaOficial",
+        "tiktok": "https://www.tiktok.com/@btsarmyboliviaoficial",
+        "instagram": "https://www.instagram.com/btsboliviaoficial",
+        "x": "https://x.com/ARMYBOLIVIA7",
+        "youtube": "https://www.youtube.com/channel/UCqAMw-vCmudM99gnPgED6sw",
+        "correo": "armybolivia7@gmail.com",
+        "otros": ""
+      },
+      "descripcionDetallada": "╔.🎃. .═════════════╗\n          𝕊𝔼ℝ𝔼ℕ𝔻𝕀ℙ𝕀𝕋𝕐\n    ✄┈ɪɴ ᴛʜᴇ sʜᴀᴅᴏᴡs┈«\n╚═════════════. .👻.╝\n\nıʟı.ʟıʟʟıʟı.ıʟʟı\n[ ᴡʜᴏ - ᴊɪᴍɪɴ]\n¹:¹⁷─⊙────── ³:⁴¹\nᵛᵒˡᵘᵐᵉ:▮▮▮▮▮▮▯▯▯\n↺ʳᵉᵖᵉᵃᵗ ⊜ᵖᵃᵘˢᵉ ↠ⁿᵉˣᵗ \n\n👻ʟ||ʟ🎃ʟ||ʟ💀ʟ||ʟ🕸️ʟ||ʟ\n\n​¡𝘼𝙍𝙈𝙔, 𝙥𝙧𝙚𝙥𝙖́𝙧𝙖𝙩𝙚 𝙥𝙖𝙧𝙖 𝙪𝙣𝙖 𝙩𝙖𝙧𝙙𝙚 𝙢𝙖́𝙜𝙞𝙘𝙖 e 𝙞𝙣𝙤𝙡𝙫𝙞𝙙𝙖𝙗𝙡𝙚! 💜✨\n​𝙉𝙤𝙨 𝙪𝙣𝙞𝙢𝙤𝙨 𝙘𝙤𝙢𝙤 𝙪𝙣𝙖 𝙫𝙚𝙧𝙙𝙖𝙙𝙚𝙧𝙖  𝙛𝙖𝙢𝙞𝙡𝙞𝙖 𝙥𝙖𝙧𝙖 𝙘𝙚𝙡𝙚𝙗𝙧𝙖𝙧 𝙚𝙡 𝙘𝙪𝙢𝙥𝙡𝙚𝙖𝙣̃𝙤𝙨 𝙙𝙚 𝙣𝙪𝙚𝙨𝙩𝙧𝙤 𝙦𝙪𝙚𝙧𝙞𝙙𝙤 🐥 𝙋𝙖𝙧𝙠 𝙅𝙞𝙢𝙞𝙣 𝙘𝙤𝙣 𝙪𝙣𝙖 𝙁𝙞𝙚𝙨𝙩𝙖 𝙏𝙚𝙢𝙖́𝙩𝙞𝙘𝙖 𝙙𝙚 𝘿𝙞𝙨𝙛𝙧𝙖𝙘𝙚𝙨 𝙥𝙤𝙧 𝙃𝙖𝙡𝙡𝙤𝙬𝙚𝙚𝙣 🎃👻.\n​𝙈𝙖́𝙨 𝙦𝙪𝙚 𝙪𝙣 𝙚𝙫𝙚𝙣𝙩𝙤, 𝙨𝙚𝙧𝙖̀ 𝙪𝙣𝙖 𝙘𝙤𝙣𝙫𝙞𝙫𝙚𝙣𝙘𝙞𝙖 𝙪́𝙣𝙞𝙘𝙖 𝙥𝙖𝙧𝙖 𝙘𝙤𝙢𝙥𝙖𝙧𝙩𝙞𝙧 𝙣𝙪𝙚𝙨𝙩𝙧𝙤 𝙖𝙢𝙤𝙧 𝙥𝙤𝙧 𝙅𝙞𝙢𝙞𝙣 𝙮 𝘽𝙏𝙎, 𝙘𝙖𝙣𝙩𝙖𝙧, 𝙧𝙚𝙞́𝙧 𝙮 𝙘𝙧𝙚𝙖𝙧 𝙧𝙚𝙘𝙪𝙚𝙧𝙙𝙤𝙨 𝙞𝙣𝙤𝙡𝙫𝙞𝙙𝙖𝙗𝙡𝙚𝙨 𝙟𝙪𝙣𝙩𝙤𝙨.\n​​¡𝙋𝙤𝙣 𝙖 𝙥𝙧𝙪𝙚𝙗𝙖 𝙩𝙪 𝙘𝙧𝙚𝙖𝙩𝙞𝙫𝙞𝙙𝙖𝙙, 𝙨𝙖𝙘𝙖 𝙩𝙪 𝙡𝙖𝙙𝙤 𝙢𝙖́𝙨 𝘼𝙍𝙈𝙔 𝙮 𝙫𝙚𝙣 𝙖 𝙘𝙚𝙡𝙚𝙗𝙧𝙖𝙧 𝙘𝙤𝙣 𝙣𝙤𝙨𝙤𝙩𝙧𝙤𝙨! ¿𝙀𝙨𝙩𝙖𝙨 𝙡𝙞𝙨𝙩𝙤 𝙥𝙖𝙧𝙖 𝙙𝙖𝙧𝙡𝙤 𝙩𝙤𝙙𝙤 𝙚𝙣 𝙚𝙡 𝙚𝙨𝙘𝙚𝙣𝙖𝙧𝙞𝙤 𝙙𝙚 𝙡𝙖 𝙙𝙞𝙫𝙚𝙧𝙨𝙞𝙤́𝙣?\n​𝘼𝙥𝙖𝙨𝙞𝙤́𝙣𝙖𝙩𝙚, 𝙘𝙚𝙡𝙚𝙗𝙧𝙖 𝙮 𝙗𝙧𝙞𝙡𝙡𝙚𝙢𝙤𝙨 𝙟𝙪𝙣𝙩𝙤𝙨. 𝘼𝙥𝙤𝙗𝙖𝙣𝙜𝙥𝙤! 💜✨\n.·:¨༺ ༻¨:·.\n┊       ┊             ┊       ┊\n┊       ┊       🕸️       ┊        ┊\n┊        🕷️                   🎃           ┊\n🍬                                               🍭\n\n🆃🅴🅽🅳🆁🅴🅼🅾️🆂:\n└────────────────╮\n\n🎃  ੈ₊˚༅༴│˖ 𝐏𝐫𝐞𝐦𝐢𝐨 𝐚𝐥 𝐦𝐞𝐣𝐨𝐫 𝐝𝐢𝐬𝐟𝐫𝐚𝐳\n🍿  ੈ₊˚༅༴│. 𝐀𝐑𝐌𝐘𝐜𝐭𝐢𝐯𝐢𝐝𝐚𝐝𝐞𝐬 𝐞𝐬𝐩𝐞𝐜𝐢𝐚𝐥𝐞𝐬\n🍭  ੈ₊˚༅༴│. 𝐈𝐧𝐭𝐞𝐫𝐜𝐚𝐦𝐛𝐢𝐨 𝐝𝐞 𝐝𝐮𝐥𝐜𝐞𝐬\n🤭  ੈ₊˚༅༴│. 𝐀𝐫𝐦𝐲𝐆𝐚𝐦𝐞𝐬\n🚨𝐃𝐞𝐛𝐞𝐬 𝐩𝐨𝐫𝐭𝐚𝐫 𝐭𝐮 𝐦𝐚𝐭𝐞𝐫𝐢𝐚𝐥 𝐝𝐞 𝐞𝐬𝐜𝐫𝐢𝐭𝐨𝐫𝐢𝐨 𝐲 𝐨𝐭𝐫𝐨𝐬.\n🎟️  ੈ₊˚༅༴│. 𝐒𝐨𝐫𝐭𝐞𝐨𝐬\n🥇  ੈ₊˚༅༴│. 𝐂𝐨𝐧𝐜𝐮𝐫𝐬𝐨𝐬\n💣  ੈ₊˚༅༴│. 𝐘 𝐦𝐚́𝐬! \n  D⃢      a⃢      t⃢      o⃢      s⃢        :\n   ┊ 📆✧ ......¹  𝟯𝟭 𝗱𝗲 𝗼𝗰𝘁𝘂𝗯𝗿𝗲\n   ┊ 📍✧ ......²  𝗖𝗲𝗻𝘁𝗿𝗼 𝗖𝘂𝗹𝘁𝘂𝗿𝗮𝗹 \"𝗠𝗨𝗡𝗔𝗬\"\n𝗘𝘀𝘁𝗮 𝘂𝗯𝗶𝗰𝗮𝗱𝗼 𝗲𝗻 𝗹𝗮 𝗔𝘃𝗲𝗻𝗶𝗱𝗮 𝟮𝟬 𝗱𝗲 𝗼𝗰𝘁𝘂𝗯𝗿𝗲 𝗲𝗻𝘁𝗿𝗲 𝗔𝘀𝗽𝗶𝗮𝘇𝘂 𝘆 𝗝𝗝 𝗣𝗲𝗿𝗲𝘇, #𝟮𝟬𝟳𝟮, 𝗽𝗹𝗮𝗻𝘁𝗮 𝗯𝗮𝗷𝗮 𝗲𝗱𝗶𝗳𝗶𝗰𝗶𝗼 𝗔𝘁𝗮𝗵𝘂𝗮𝗹𝗹𝗽𝗮. \n┊ ⏰✧ ......³ 𝟭𝟰:𝟬𝟬\n┊ 🪀❧ ......⁴ 𝟲𝟴𝟭𝟳𝟮𝟴𝟰𝟱\n🇨 🇴 🇸 🇹 🇴   | 𝑩𝒔. 𝟮𝟴\n「 🐶░╎𝑨𝒍𝒄𝒂𝒏𝒄𝒊̀𝒂 𝒄𝒉𝒊𝒎𝒎𝒚 𝒑𝒂𝒓𝒂 𝒑𝒊𝒏𝒕𝒂𝒓\n「 🀄░╎𝟏 𝒑𝒉𝒐𝒕𝒐𝒄𝒂𝒓𝒅\n「 📿░╎𝟏 𝑴𝒂𝒏𝒊𝒍𝒍𝒂 𝑵𝒆𝒐𝒏\n「 🎟️░╎𝟏 𝒕𝒊𝒄𝒌𝒆𝒕 𝒃𝒐𝒄𝒂𝒅𝒊𝒕𝒐. \n「 🎟️░╎𝟏 𝒕𝒊𝒄𝒌𝒆𝒕 𝒓𝒆𝒄𝒖𝒆𝒓𝒅𝒐. \n(𝘌𝘯 𝘱𝘳𝘦-𝘷𝘦𝘯𝘵𝘢𝘴) \n𝗖𝗼𝗻𝘁𝗮𝗰𝘁𝗼𝘀: 𝟳𝟲𝟮𝟵𝟮𝟵𝟵𝟵\n                    𝟲𝟴𝟭𝟳𝟮𝟴𝟰𝟱\n𝗣𝗮𝗴𝗼𝘀 𝗽𝗼𝗿 𝗤𝗥. \n𝘋𝘪́𝘢 𝘥𝘦𝘭 𝘦𝘷𝘦𝘯𝘵𝘰:\n🇨 🇴 🇸 🇹 🇴   | 𝑩𝒔. 𝟮𝟬\n「 🀄░╎𝟏 𝒑𝒐𝒔𝒕𝒆𝒓\n「 🀄░╎𝟏 𝒑𝒉𝒐𝒕𝒐𝒄𝒂𝒓𝒅\n「 📿░╎𝟏 𝑴𝒂𝒏𝒊𝒍𝒍𝒂 𝑵𝒆𝒐𝒏\n「 🎟️░╎𝟏 𝒕𝒊𝒄𝒌𝒆𝒕 𝒃𝒐𝒄𝒂𝒅𝒊𝒕𝒐. \n「 🎟️░╎𝟏 𝒕𝒊𝒄𝒌𝒆𝒕 𝒓𝒆𝒄𝒖𝒆𝒓𝒅𝒐. \n\n𝑨𝒓𝒎𝒚 𝒔𝒊 𝒅𝒆𝒔𝒆𝒂𝒔 𝒂𝒏̃𝒂𝒅𝒊𝒓 𝒂𝒍𝒈𝒐 𝒂 𝒕𝒖 𝒆𝒏𝒕𝒓𝒂𝒅𝒂 𝒕𝒆𝒏𝒆𝒎𝒐𝒔 𝒍𝒂𝒔 𝒔𝒊𝒈𝒖𝒊𝒆𝒏𝒕𝒆𝒔 𝒐𝒑𝒄𝒊𝒐𝒏𝒆𝒔 𝒑𝒂𝒓𝒂 𝒕𝒊:\n𝑪𝒐𝒏𝒕𝒂𝒓𝒆𝒎𝒐𝒔 𝒄𝒐𝒏 𝒍𝒐𝒔 𝒄𝒐𝒏𝒑𝒍𝒆𝒎𝒆𝒏𝒕𝒐𝒔 𝒑𝒂𝒓𝒂 𝒂𝒓𝒎𝒂𝒓 𝒕𝒖 𝒔𝒆𝒕 𝒄𝒖𝒎𝒑𝒍𝒆𝒂𝒏̃𝒆𝒓𝒐.\n(𝖵𝖺́𝗅𝗂𝖽𝗈 𝖾𝗇 𝗉𝗋𝖾-𝗏𝖾𝗇𝗍𝖺) \n🅢🅔🅣🅢 🅔🅢🅟🅔🅒🅘🅐🅛🅔🅢:\n\n🇼 🇭 🇴  | 𝑩𝒔. 𝟳𝟱\n「👜 ░╎𝑴𝒐𝒓𝒓𝒂𝒍 𝑪𝒉𝒊𝒎𝒎𝒚\n「💌 ░╎𝟐 𝑷𝒉𝒐𝒕𝒐 𝒄𝒂𝒓𝒅𝒔\n\n🇫 🇮 🇱 🇹 🇪 🇷   | 𝑩𝒔. 𝟳𝟬\n「 🤖░╎𝑭𝒖𝒏𝒌𝒐 𝑱𝒊𝒎𝒊𝒏\n「 💌░╎𝟐 𝒑𝒉𝒐𝒕𝒐 𝒄𝒂𝒓𝒅𝒔\n\n🇱 🇮 🇪   | 𝑩𝒔. 𝟯𝟱\n「 📒░╎𝑴𝒊𝒏𝒊𝒂𝒈𝒆𝒏𝒅𝒂 \n「 💌░╎𝟏 𝑷𝒉𝒐𝒕𝒐 𝒄𝒂𝒓𝒅\n\n🚨𝘊𝘶𝘱𝘰𝘴 𝘭𝘪𝘮𝘪𝘵𝘢𝘥𝘰𝘴 𝘺 𝘢 𝘦𝘭𝘦𝘤𝘤𝘪𝘰́𝘯 𝘥𝘦𝘭 𝘢𝘴𝘪𝘴𝘵𝘦𝘯𝘵𝘦 ( 𝘭𝘢 𝘤𝘰𝘮𝘱𝘳𝘢 𝘥𝘦 𝘦𝘴𝘵𝘰𝘴 𝘴𝘦𝘵𝘴 𝘯𝘰 𝘦𝘴 𝘧𝘰𝘳𝘻𝘰𝘴𝘢) . \n🚨 𝘕𝘰 𝘩𝘢𝘺 𝘳𝘦𝘴𝘦𝘳𝘷𝘢𝘴. \n\n🅝🅞🅣🅘 🅑🅐🅝🅖🅣🅐🅝:\n𝙰𝚁𝙼𝚈 𝚝𝚎𝚗𝚍𝚛𝚎𝚖𝚘𝚜 𝚋𝚘𝚗𝚒𝚝𝚊𝚜 𝚊𝚌𝚝𝚒𝚟𝚒𝚍𝚊𝚍𝚎𝚜 𝚢 𝚓𝚞𝚎𝚐𝚘𝚜, 𝚎𝚗𝚝𝚛𝚎 𝚕𝚘𝚜 𝚌𝚞𝚊𝚕𝚎𝚜 𝚎𝚜𝚝𝚊𝚛𝚊́ 𝚎𝚕 𝚙𝚒𝚗𝚝𝚊𝚍𝚘 𝚍𝚎 𝚕𝚊 𝙰𝚕𝚌𝚊𝚗𝚌𝚒𝚊 𝚍𝚎 𝙲𝚑𝚒𝚖𝚖𝚢. \n𝙿𝚘𝚛 𝚕𝚘 𝚌𝚞𝚊𝚕 𝚍𝚎𝚋𝚎𝚛𝚊́𝚜 𝚝𝚛𝚊𝚎𝚛 𝚝𝚞 𝚙𝚒𝚗𝚝𝚞𝚛𝚊 𝚢 𝚙𝚒𝚗𝚌𝚎𝚕. \n\n🚨🚨🚨🚨🚨\n𝖤𝗏𝖾𝗇𝗍𝗈 𝗌𝗎𝗃𝖾𝗍𝗈 𝖺 𝗆𝗈𝖽𝗂𝖿𝗂𝖼𝖺𝖼𝗂𝗈𝗇𝖾𝗌, 𝗌𝗂́𝗀𝗎𝖾𝗇𝗈𝗌 𝖾𝗇 𝗋𝖾𝖽𝖾𝗌 𝗌𝗈𝖼𝗂𝖺𝗅𝖾𝗌 𝗒 𝖾𝗇𝗍𝖾𝗋𝖺𝗋𝗍𝖾 𝖽𝖾 𝗆𝖺́𝗌 𝖺𝖼𝗍𝗂𝗏𝗂𝖽𝖺𝖽𝖾𝗌. \n\n║▌│█║▌│ █║▌│█│║▌║\n𝙊𝙧𝙜𝙖𝙣𝙞𝙯𝙖𝙙𝙤 𝙥𝙤𝙧:\nA.R.M.Y. 방탄소년단 BOLIVIA\n2013 - 2026\n𝟙𝟛 𝙖𝙣̃𝙤𝙨 𝙘𝙤𝙢𝙤 𝙛𝙖𝙢𝙞𝙡𝙞𝙖",
+      "convocatoria": {
+        "id": "",
+        "abierta": false,
+        "descripcion": "",
+        "categoriasParticipacion": [
+          {
+            "nombre": "",
+            "descripcion": ""
+          }
+        ],
+        "requisitos": [],
+        "requisitosAudio": {
+          "formato": "",
+          "calidadRecomendada": "",
+          "tamanoMaximo": "",
+          "duracionMaxima": "",
+          "notasImportantes": []
+        },
+        "materialSolicitado": "",
+        "fechasImportantes": {
+          "cierreInscripciones": "",
+          "fechaPresentacion": ""
+        }
+      }
+    },
+    {
+        "id": "evt-our-bin-home",
+        "titulo": "OUR BIN HOME",
+        "subtitulo": "",
+        "visibleEnEventos": true,
+        "imagenBanner": "../assets/images/eventos/evento-our-bin-home.jpg",
+        "fecha": "29 de NOVIEMBRE de 2026",
+        "hora": "16:00",
+        "lugar": {
+            "recinto": "BOULEVARD CAMACHO",
+            "direccion": "Av. Camacho esq. Calle Bueno",
+            "ciudad": "La Paz, Bolivia"
+        },
+        "precioEntrada": "Bs.35",
+        "descripcionBreve": "MOA, pasemos un momento junt@s, lleno de paz y calma celebrando el cumpleaños de nuestro líder Choi Soobin.",
+        "organizador": {
+            "nombre": "TXT Bolivia",
+            "descripcion": "Unión de Bases a Nivel Nacional de Fanclubs dedicados al apoyo de TOMORROW X TOGETHER. MOA Bolivia",
+            "whatsapp": "",
+            "grupoWhatsapp": "https://chat.whatsapp.com/Bnf9Uy3epeiEYlMxt9InGS",
+            "facebook": "https://www.facebook.com/TXTBoliviaFanbase/",
+            "tiktok": "",
+            "instagram": "",
+            "x": "",
+            "youtube": "",
+            "correo": "",
+            "otros": ""
+        },
+        "descripcionDetallada": "♡⌂ 𝕆𝕦𝕣 𝔹𝕚𝕟 ℍ𝕠𝕞𝕖 ♡⌂\n\nMoa Pasemos un momento junt@s, lleno de paz y calma celebrando el cumpleaños de nuestro lider Choi Soobin\n 🐰 \n\n⾕ Fecha: 29 de Noviembre\n⾕ Hora: 14:00 PM\n⾕ Lugar: Boulevard Camacho\n⾕ Precio: 35 bs\n\n🄲🄾🄽🅃🄴🄽🄸🄳🄾\n\n合 Ppulbatu de peluche (Young Meong)\n合 Figura Ppulbatu \n合 Photocards\n合  Stickers\n合 Slogan\n合  Refrigerio\n合 Llavero\n\n✧˚ ༘ ⋆｡♡˚🏠︎.ೃ࿔ ⌂*:･\n\n𝓐𝓬𝓽𝓲𝓿𝓲𝓭𝓪𝓭𝓮𝓼\n\n⾕ Carta de desahogo\n⾕ Mensajes a para Soobin\n⾕ Juegos\n⾕ Trivia Soobin\n⾕ Rifas \n\nᨒ 𓆈 🏠︎ 𓆣 🏠︎ 𓆙 ᨒ\n\n🧨 Participa de nuestra rifa por nuestro premio especial 🧨 \n\nUn album sellado de TXT (Sorpresa) \n\nᨒ 𓆈 𖤓 𓆣 𖤓 𓆙 ᨒ\nTe esperamos ☺️\n\nᵢₙᵥᵢₜₐₙ\nTXT MOA BOLIVIA\n\n📌 https://chat.whatsapp.com/Bnf9Uy3epeiEYlMxt9InGS",
+        "convocatoria": {
+            "id": "conv-our-bin-home",
+            "abierta": true,
+            "descripcionBreve": "Celebración del cumpleaños de Choi Soobin, miembro de TXT. Presentaciones de grupos de Dance Cover exclusivamente de TXT y solistas Dance Cover de SOOBIN.",
+            "descripcionDetallada": "🏡 ¡El escenario de OUR BIN HOME también es para ti, MOA!\n\nInvitamos a agrupaciones y solistas de K-pop Dance Cover a formar parte de esta celebración especial dedicada al cumpleaños de nuestro querido líder Choi Soobin. 🐰💙\n\nQueremos compartir el talento, la creatividad y la pasión de la comunidad Dance Cover a través de presentaciones inspiradas en la música de TOMORROW X TOGETHER.\n\nBuscamos presentaciones que llenen de energía y emoción esta celebración, permitiéndonos disfrutar juntos de las increíbles coreografías de TXT.\n\n¡Prepara tu coreografía, reúne a tu equipo y ven a celebrar el cumpleaños de Soobin con nosotros! 🏡✨",
+            "categoriasParticipacion": [
+                {
+                    "nombre": "Dance Cover Grupal",
+                    "descripcion": "Presentaciones grupales de coreografías de TOMORROW X TOGETHER. Se permite la participación de grupos con coreografías completas o adaptaciones de sus canciones."
+                },
+                {
+                    "nombre": "Dance Cover Solista",
+                    "descripcion": "Presentaciones individuales de coreografías de TOMORROW X TOGETHER, incluyendo interpretaciones de las partes de baile de sus integrantes."
+                }
+            ],
+        "requisitos": ["Ser bailarín/a de K-pop Dance Cover o formar parte de una agrupación.", "Preparar una presentación basada en canciones de TOMORROW X TOGETHER.", "Cada agrupación o solista podrá participar con una única presentación.", "Enviar la pista de audio correspondiente a la presentación.", "Cumplir con los horarios y las indicaciones establecidas por la organización."],
+        "requisitosAudio": {
+            "formato": "MP3",
+            "calidadRecomendada": "de 256 kbps a 320 kbps",
+            "tamanoMaximo": "20 MB",
+            "duracionMaxima": "5 minutos",
+            "notasImportantes": []
+        },
+        "materialSolicitado": "",
+        "fechasImportantes": {
+            "cierreInscripciones": "27 de noviembre",
+            "fechaPresentacion": "29 de noviembre"
+        }
+      }
+    }
+  ]
+}
